@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="cowsmo-architecture-current" name="Arquitectura vigente">
+    <mxGraphModel dx="3279" dy="1279" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1160" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0B1E33;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="1160" width="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="header" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#142D46;strokeColor=#53748B;strokeWidth=2;fontColor=#F6E8CC;fontFamily=Arial;align=left;verticalAlign=middle;spacingLeft=24;spacingRight=18;shadow=1;" value="&lt;div style=&#39;text-align:left&#39;&gt;&lt;b style=&#39;font-size:25px&#39;&gt;COWSMO: SPACE RESCUE&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:19px&#39;&gt;Arquitectura lógica del ecosistema&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:12px&#39;&gt;Versión documental: referencia vigente (sin número asignado) · Estado: diseño previsto; integración completa pendiente&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="1520" x="40" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="presentation-frame" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10263B;strokeColor=#426079;strokeWidth=1;dashed=1;dashPattern=6 4;arcSize=12;" value="" vertex="1">
+          <mxGeometry height="245" width="1520" x="40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="services-frame" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10263B;strokeColor=#426079;strokeWidth=1;dashed=1;dashPattern=6 4;arcSize=12;" value="" vertex="1">
+          <mxGeometry height="195" width="1520" x="40" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="data-frame" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10263B;strokeColor=#426079;strokeWidth=1;dashed=1;dashPattern=6 4;arcSize=12;" value="" vertex="1">
+          <mxGeometry height="175" width="1520" x="40" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="infrastructure-frame" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10263B;strokeColor=#426079;strokeWidth=1;dashed=1;dashPattern=6 4;arcSize=12;" value="" vertex="1">
+          <mxGeometry height="155" width="1520" x="40" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="presentation-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#B9D4E3;fontFamily=Arial;fontSize=15;fontStyle=1;" value="01 · CAPA DE PRESENTACIÓN" vertex="1">
+          <mxGeometry height="30" width="430" x="65" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="services-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#B9D4E3;fontFamily=Arial;fontSize=15;fontStyle=1;" value="02 · CAPA DE SERVICIOS" vertex="1">
+          <mxGeometry height="30" width="430" x="65" y="462" as="geometry" />
+        </mxCell>
+        <mxCell id="data-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#B9D4E3;fontFamily=Arial;fontSize=15;fontStyle=1;" value="03 · CAPA DE DATOS" vertex="1">
+          <mxGeometry height="30" width="430" x="65" y="697" as="geometry" />
+        </mxCell>
+        <mxCell id="infra-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#B9D4E3;fontFamily=Arial;fontSize=15;fontStyle=1;" value="04 · INFRAESTRUCTURA PREVISTA" vertex="1">
+          <mxGeometry height="30" width="520" x="65" y="907" as="geometry" />
+        </mxCell>
+        <mxCell id="unity" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1DFC0;strokeColor=#B77C3D;strokeWidth=2;fontColor=#20344A;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;spacing=10;shadow=1;" value="&lt;div style=&#39;text-align:center&#39;&gt;&lt;b style=&#39;font-size:17px&#39;&gt;VIDEOJUEGO UNITY&lt;/b&gt;&lt;br&gt;Unity 6 · C# · 2.5D&lt;br&gt;PC/Windows · Android&lt;br&gt;&lt;span style=&#39;font-size:12px;color:#68543B&#39;&gt;Estado reportado: prototipo parcial de un nivel&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="165" width="445" x="75" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="pwa" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1DFC0;strokeColor=#4A9A9A;strokeWidth=2;fontColor=#20344A;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;spacing=10;shadow=1;" value="&lt;div style=&#39;text-align:center&#39;&gt;&lt;b style=&#39;font-size:17px&#39;&gt;PWA&lt;/b&gt;&lt;br&gt;&lt;span style=&#39;font-size:14px&#39;&gt;Stack seleccionado: React · TypeScript · Vite · Tailwind CSS&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:12px&#39;&gt;Estado reportado: navegación, perfil y funciones parciales&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:11px;color:#68543B&#39;&gt;Uso técnico de cada tecnología en el prototipo no verificado&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="165" width="445" x="578" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="flutter" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1DFC0;strokeColor=#5D8DB3;strokeWidth=2;fontColor=#20344A;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;spacing=10;shadow=1;" value="&lt;div style=&#39;text-align:center&#39;&gt;&lt;b style=&#39;font-size:17px&#39;&gt;APLICACIÓN MÓVIL&lt;/b&gt;&lt;br&gt;Flutter&lt;br&gt;Sistema operativo objetivo por confirmar&lt;br&gt;&lt;span style=&#39;font-size:12px;color:#68543B&#39;&gt;Estado reportado: desarrollo inicial y pantallas parciales&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="165" width="445" x="1080" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="clients-note" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#D7E2E8;fontFamily=Arial;fontSize=13;fontStyle=2;" value="Las tres relaciones con la API son previstas; no representan una integración confirmada." vertex="1">
+          <mxGeometry height="32" width="1040" x="280" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="api" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8D0A7;strokeColor=#D8953D;strokeWidth=3;fontColor=#20344A;fontFamily=Arial;fontSize=16;align=center;verticalAlign=middle;spacing=10;shadow=1;" value="&lt;div style=&#39;text-align:center&#39;&gt;&lt;b style=&#39;font-size:20px&#39;&gt;BACKEND / API COMPARTIDA&lt;/b&gt;&lt;br&gt;Python · FastAPI&lt;br&gt;&lt;span style=&#39;font-size:13px&#39;&gt;Autenticación prevista: JWT · Access Token + Refresh Token&lt;/span&gt;&lt;br&gt;&lt;span style=&#39;font-size:12px;color:#68543B&#39;&gt;Estado reportado: prototipo FastAPI funcional; integración con clientes no confirmada&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="970" x="315" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="data-note" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#D7E2E8;fontFamily=Arial;fontSize=12;fontStyle=2;" value="Distribución de entidades, esquemas y conexiones concretas: pendientes de definición." vertex="1">
+          <mxGeometry height="30" width="440" x="70" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="mongodb" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1DFC0;strokeColor=#69A77A;strokeWidth=2;fontColor=#20344A;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;spacing=8;shadow=1;" value="&lt;div style=&#39;text-align:center&#39;&gt;&lt;b style=&#39;font-size:17px&#39;&gt;MongoDB&lt;/b&gt;&lt;br&gt;Datos de API · Contenido · Rankings&lt;br&gt;&lt;span style=&#39;font-size:12px;color:#68543B&#39;&gt;Estado reportado: implementación parcial&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="520" x="250" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="mysql" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1DFC0;strokeColor=#5D8DB3;strokeWidth=2;fontColor=#20344A;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;spacing=8;shadow=1;" value="&lt;div style=&#39;text-align:center&#39;&gt;&lt;b style=&#39;font-size:17px&#39;&gt;MySQL&lt;/b&gt;&lt;br&gt;Datos estructurados del videojuego&lt;br&gt;&lt;span style=&#39;font-size:12px;color:#68543B&#39;&gt;Estado reportado: implementación parcial&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="520" x="830" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="unity-api" edge="1" parent="1" source="unity" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F0B35A;strokeWidth=2;dashed=1;dashPattern=8 5;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="api" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pwa-api" edge="1" parent="1" source="pwa" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F0B35A;strokeWidth=2;dashed=1;dashPattern=8 5;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="api" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flutter-api" edge="1" parent="1" source="flutter" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F0B35A;strokeWidth=2;dashed=1;dashPattern=8 5;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="api" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="api-mongo" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F0B35A;strokeWidth=2;dashed=1;dashPattern=8 5;endArrow=block;endFill=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="mongodb" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="api-mysql" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F0B35A;strokeWidth=2;dashed=1;dashPattern=8 5;endArrow=block;endFill=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="mysql" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="infra-compose" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#183650;strokeColor=#7FA8BD;strokeWidth=2;fontColor=#F3E7CE;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&#39;text-align:center&#39;&gt;&lt;b style=&#39;font-size:17px&#39;&gt;Docker Compose&lt;/b&gt;&lt;br&gt;Entorno local previsto&lt;br&gt;&lt;span style=&#39;font-size:12px&#39;&gt;Configuración no verificada&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="85" width="650" x="100" y="945" as="geometry" />
+        </mxCell>
+        <mxCell id="infra-cloudrun" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#183650;strokeColor=#7FA8BD;strokeWidth=2;fontColor=#F3E7CE;fontFamily=Arial;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&#39;text-align:center&#39;&gt;&lt;b style=&#39;font-size:17px&#39;&gt;Google Cloud Run&lt;/b&gt;&lt;br&gt;Destino de despliegue previsto&lt;br&gt;&lt;span style=&#39;font-size:12px&#39;&gt;No implementado ni confirmado&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="85" width="650" x="850" y="945" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#142D46;strokeColor=#426079;strokeWidth=1;fontColor=#F3E7CE;fontFamily=Arial;fontSize=12;align=left;verticalAlign=middle;spacingLeft=16;spacingRight=12;" value="&lt;b&gt;LEYENDA&lt;/b&gt;   &lt;font color=&#39;#F0B35A&#39;&gt;╌╌▶&lt;/font&gt; Relación prevista, no integración confirmada.   &lt;font color=&#39;#B9D4E3&#39;&gt;Estado de prototipo reportado en la documentación; no verificado por este diagrama.&lt;/font&gt;   La arquitectura no define endpoints, protocolo API, esquemas ni topología de despliegue." vertex="1">
+          <mxGeometry height="55" width="1520" x="40" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="source-note" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#9FB7C8;fontFamily=Arial;fontSize=10;" value="Fuente: Docs/arquitectura/arquitectura.md · Docs/proyecto.md · README.md. Las relaciones dibujadas son lógicas y previstas." vertex="1">
+          <mxGeometry height="18" width="1040" x="520" y="1137" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
