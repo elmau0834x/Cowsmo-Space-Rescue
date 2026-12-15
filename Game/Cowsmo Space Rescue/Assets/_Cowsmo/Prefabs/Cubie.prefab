@@ -142,5 +142,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e1d9c54bb8a683a409754c06539b71a0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collectible
-  itemID: energy
+  itemID: coin
   quantity: 1

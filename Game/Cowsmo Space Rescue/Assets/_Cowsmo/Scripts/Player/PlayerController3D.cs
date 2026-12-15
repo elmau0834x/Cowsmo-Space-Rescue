@@ -14,18 +14,40 @@ public class PlayerController3D : MonoBehaviour
     public float checkRadius = 0.25f;
 
     private Rigidbody2D rb;
-    public Animator anim; // <-- Esta es la línea que faltaba declarar
+    public Animator anim;
     private float horizontalInput;
     private bool isGrounded;
+    private bool wasGrounded;
     private bool facingRight = true;
     private float fixedZPosition;
+
+    private bool hasWalkParam;
+    private bool hasGroundedParam;
+    private bool hasJumpParam;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        anim = GetComponentInChildren<Animator>(); // <-- Aquí se obtiene el componente
+        if (anim == null) anim = GetComponentInChildren<Animator>();
         fixedZPosition = transform.position.z;
         rb.constraints = RigidbodyConstraints2D.FreezeRotation;
+
+        CacheAnimatorParameters();
+    }
+
+    void CacheAnimatorParameters()
+    {
+        if (anim == null) return;
+
+        foreach (AnimatorControllerParameter param in anim.parameters)
+        {
+            if (param.name == "walk" && param.type == AnimatorControllerParameterType.Float)
+                hasWalkParam = true;
+            else if (param.name == "IsGrounded" && param.type == AnimatorControllerParameterType.Bool)
+                hasGroundedParam = true;
+            else if (param.name == "Jump" && param.type == AnimatorControllerParameterType.Trigger)
+                hasJumpParam = true;
+        }
     }
 
     void Update()
@@ -39,22 +61,29 @@ public class PlayerController3D : MonoBehaviour
         }
 
         // 2. Detección de suelo en 2D
+        wasGrounded = isGrounded;
         if (groundCheck != null)
         {
             isGrounded = Physics2D.OverlapCircle(groundCheck.position, checkRadius, groundLayer);
+        }
+
+        // Limpia el trigger de salto al aterrizar para evitar repeticiones
+        if (isGrounded && !wasGrounded && anim != null && hasJumpParam)
+        {
+            anim.ResetTrigger("Jump");
         }
 
         // 3. Salto (Tecla Espacio)
         if (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame && isGrounded)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
-            if (anim != null)
+            if (anim != null && hasJumpParam)
             {
                 anim.SetTrigger("Jump");
             }
         }
 
-        // 4. Actualizar animación de caminar
+        // 4. Actualizar parámetros del Animator
         UpdateAnimations();
 
         FlipModel();
@@ -74,12 +103,13 @@ public class PlayerController3D : MonoBehaviour
 
     void UpdateAnimations()
     {
-        if (anim != null)
-        {
-            // Envía 1.0 al moverse y 0.0 al detenerse usando tu parámetro Float "walk"
+        if (anim == null) return;
+
+        if (hasWalkParam)
             anim.SetFloat("walk", Mathf.Abs(horizontalInput));
-            anim.SetBool("isGrounded", isGrounded);
-        }
+
+        if (hasGroundedParam)
+            anim.SetBool("IsGrounded", isGrounded);
     }
 
     void FlipModel()

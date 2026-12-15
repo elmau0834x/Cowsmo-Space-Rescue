@@ -7,7 +7,8 @@ public class CameraFollow : MonoBehaviour
 
     [Header("Configuración de Seguimiento")]
     public float smoothTime = 0.15f;
-    public Vector3 offset = new Vector3(0f, 1.3f, -6f);
+    public Vector3 offset = new Vector3(0f, 1.8f, -9.5f);
+    public float lookAheadX = 1.5f; // Adelanta un poco el encuadre hacia donde mira el jugador
     public bool centrarAlIniciar = true;
 
     [Header("Límites del Nivel (Opcional)")]
@@ -35,7 +36,8 @@ public class CameraFollow : MonoBehaviour
 
     private Vector3 CalcularPosicionObjetivo()
     {
-        float posX = target.position.x + offset.x;
+        float facing = target.localScale.x >= 0f ? 1f : -1f;
+        float posX = target.position.x + offset.x + (facing * lookAheadX);
         float posY = target.position.y + offset.y;
         float posZ = target.position.z + offset.z;
 
