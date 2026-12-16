@@ -42,7 +42,8 @@ No forman parte del total:
 - Los importes se expresan en pesos mexicanos y corresponden a una distribución estimada de trabajo; no se adjuntan cotizaciones vinculantes.
 - La bolsa de perfiles y las cantidades, duraciones y funciones listadas son referencias de dimensionamiento. No acreditan la contratación, disponibilidad, dedicación efectiva ni salarios acordados de las personas.
 - La provisión patronal se estima en 32% sobre la bolsa profesional y requiere cálculo legal y fiscal para las condiciones reales de contratación.
-- El documento de presupuesto utiliza un horizonte de desarrollo de 10 meses como referencia, pendiente de revalidación junto con el alcance.
+- El presupuesto conserva un horizonte relativo de 10 meses (M1–M10) para dimensionar fases y periodos de perfiles en la estimación de desarrollo y lanzamiento. No se presenta como flujo de caja ni como horizonte de operación anual.
+- El periodo oficial de ejecución del proyecto es de cuatro meses, septiembre–diciembre, sin año confirmado. Las fuentes no explican cómo se relacionan esos cuatro meses con el horizonte presupuestario de diez meses; ambas referencias se conservan y requieren decisión del responsable. No se ajustan importes, cantidades ni duraciones.
 - La contingencia se estima en 15% del subtotal antes de contingencia y se redondea a $45,652 MXN.
 - La fuente presenta los importes antes de IVA. El tratamiento fiscal, impuestos, retenciones y efecto en flujo de caja deben confirmarse.
 - Las herramientas, servicios cloud, dispositivos y servicios externos son partidas de referencia, no proveedores seleccionados ni servicios contratados.
@@ -53,7 +54,7 @@ No forman parte del total:
 
 ### 5.1 Recursos humanos
 
-La bolsa estimada de perfiles profesionales suma **$174,042 MXN**. La cantidad y los meses indicados son referencias del documento presupuestario, no una plantilla contratada ni una nómina aprobada.
+La bolsa estimada de perfiles profesionales suma **$174,042 MXN**. La cantidad y los meses indicados son referencias del documento presupuestario, no una plantilla contratada ni una nómina aprobada. Sus meses de referencia forman parte del horizonte estimativo M1–M10; no se prorratean ni se ajustan a los cuatro meses oficiales de ejecución.
 
 | Perfil de referencia | Cantidad ref. | Meses ref. | Bolsa estimada |
 |---|---:|---:|---:|
@@ -209,7 +210,7 @@ No se calcula el costo total de propiedad, punto de equilibrio ni plazo de recup
 
 | Riesgo | Implicación financiera |
 |---|---|
-| Alcance del MVP sin cerrar | El monto puede no cubrir los entregables finalmente priorizados; los cinco macro niveles y los tres niveles mencionados para el MVP no tienen relación definida. |
+| Selección de macro niveles del MVP | El MVP contempla tres de los cinco macro niveles generales; la selección nominal puede modificar el esfuerzo y los entregables incluidos en la estimación. |
 | Estimaciones de personal sin contratación ni cotización | La bolsa, cantidad de perfiles, duración y provisión patronal pueden cambiar al definir equipo y modalidad de contratación. |
 | Precios, impuestos y tarifas variables | Licencias, publicación, moneda extranjera, IVA, retenciones y cargos de servicio pueden modificar el costo final. |
 | Infraestructura no dimensionada | El volumen de usuarios, disponibilidad, almacenamiento, transferencias, respaldos y monitoreo todavía no está definido. |
@@ -224,7 +225,8 @@ No se calcula el costo total de propiedad, punto de equilibrio ni plazo de recup
 - Los perfiles profesionales y sus bolsas no equivalen a salarios, honorarios ni contratos acordados.
 - Las partidas de equipo, herramientas, infraestructura y servicios no están respaldadas por cotizaciones formales en el documento consultado.
 - Los importes se presentan antes de IVA; no se calcula un flujo de caja con impuestos, retenciones u otros tratamientos fiscales.
-- El plazo de 10 meses, las cantidades de referencia del equipo y el alcance técnico requieren revalidación.
+- La relación entre el periodo oficial de ejecución de cuatro meses y el horizonte presupuestario relativo de diez meses debe aclararse; las duraciones y cifras de la estimación no se modifican en este documento.
+- Las cantidades de referencia del equipo y el alcance técnico requieren revalidación.
 - La cobertura del monto frente a la integración de Unity, la PWA (React, TypeScript, Vite y Tailwind CSS), Flutter, FastAPI, MongoDB y MySQL no está demostrada.
 - La mención de una partida para pruebas, seguridad o lanzamiento no acredita que se hayan ejecutado pruebas ni publicado productos.
 - No se dispone de ingresos reales, costos anuales validados ni una estrategia comercial aprobada para calcular retorno.

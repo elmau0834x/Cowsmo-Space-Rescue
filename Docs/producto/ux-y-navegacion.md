@@ -1,6 +1,6 @@
 # UX, navegación e interfaces — Cowsmo: Space Rescue
 
-> Estado: documentación de referencias y prototipos visuales; no equivale a especificaciones finales ni certifica interfaces implementadas.
+> Estado: documentación de referencias y prototipos visuales; no equivale a especificaciones finales ni certifica interfaces implementadas. PWA y Flutter incluyen clientes API; Unity consulta health y catálogo, pero no sincroniza progreso o puntuaciones. **Pendiente de validación end-to-end.**
 
 ## 1. Introducción y propósito
 
@@ -26,24 +26,24 @@ La dirección visual de referencia conserva:
 
 - Estética artesanal de cartón corrugado, papel kraft y componentes construidos en capas.
 - Ambientación espacial con fondos azul oscuro, estrellas y planetas.
-- Personajes caricaturescos/chibi y el diseño existente de Moo-ry, como se aprecia en el GDD.
+- Personajes caricaturescos/chibi y el diseño existente de Moo-Ry, como se aprecia en el GDD.
 - Contraste temático entre entornos contaminados y restaurados, apoyado por las referencias cromáticas existentes.
 - Marcos, tarjetas y superficies que evocan papel y materiales teatrales, presentes en el visor de sketches y la referencia de interfaz.
 
 Los dibujos de las pantallas históricas se muestran en escala de grises; no deben interpretarse como una definición de colores finales. Las paletas de color son referencias, no tokens completos de interfaz. No se propone cambiar el diseño de los personajes ni introducir el morado como color dominante.
 
-Referencias disponibles: [paletas y concepto visual](../recursos/identidad/referencias-visuales/), [Moo-ry e identidad](../recursos/identidad/referencias-visuales/Protagonista%20e%20Identidad%20%28Moo-Ry%20%26%20Logo%29.png), [entorno restaurado](../recursos/identidad/referencias-visuales/Entorno%20Limpio%20%26%20Bio-Bloom%20%28Verdalia%20_%20Planeta%20Restaurado%29.png), [entorno contaminado](../recursos/identidad/referencias-visuales/Entorno%20Contaminado%20%26%20Chatarra%20%28N%C3%A9bularis%20_%20Dominio%20Industrial%29.png) e [interfaz y materiales](../recursos/identidad/referencias-visuales/Interfaz%20de%20Usuario%20%26%20Materiales%20Teatrales%20%28UI%20_%20HUD%29.png).
+Referencias disponibles: [paletas y concepto visual](../recursos/identidad/referencias-visuales/), [Moo-Ry e identidad](../recursos/identidad/referencias-visuales/Protagonista%20e%20Identidad%20%28Moo-Ry%20%26%20Logo%29.png), [entorno restaurado](../recursos/identidad/referencias-visuales/Entorno%20Limpio%20%26%20Bio-Bloom%20%28Verdalia%20_%20Planeta%20Restaurado%29.png), [entorno contaminado](../recursos/identidad/referencias-visuales/Entorno%20Contaminado%20%26%20Chatarra%20%28N%C3%A9bularis%20_%20Dominio%20Industrial%29.png) e [interfaz y materiales](../recursos/identidad/referencias-visuales/Interfaz%20de%20Usuario%20%26%20Materiales%20Teatrales%20%28UI%20_%20HUD%29.png).
 
 ## 4. Usuarios y necesidades
 
 | Grupo descrito en las fuentes | Necesidades contempladas | Estado |
 |---|---|---|
-| Jugadores del videojuego | Acceder a la aventura, niveles, perfil, progreso y resultados que se diseñen. | El GDD propone jugadores casuales de 8 a 25 años; el README vigente presenta el proyecto de forma amplia sin fijar un rango de edad, y el Canvas plantea segmentos distintos. El público prioritario no está validado. |
+| Jugadores del videojuego | Acceder a la aventura, niveles, perfil, progreso y resultados que se diseñen. | Público objetivo general confirmado: 8–25 años. El Canvas propone segmentos internos 8–17 y 18–25; su prioridad y validación de mercado no están confirmadas. |
 | Usuarios de PWA y Flutter | Consultar perfiles, progreso y contenido contemplados para el ecosistema; los sketches históricos también muestran pantallas de estadísticas y logros. | Los sketches son propuestas, no evidencia de implementación. Las funciones y su prioridad por producto requieren especificación. |
 | Administrador | El README de sketches menciona un rol administrador para gestionar niveles, misiones, recompensas y estadísticas. | No hay pantallas administrativas en los catálogos visibles de la PWA o Flutter; el rol y sus interfaces requieren confirmación. |
 | Docentes y compradores adultos | Aparecen como segmentos considerados en el Canvas. | No hay necesidades de interfaz ni flujos específicos documentados para ellos. |
 
-Las necesidades de esta tabla son propuestas documentales; no provienen de entrevistas o pruebas con usuarios.
+Las necesidades de esta tabla son propuestas documentales; no provienen de entrevistas o pruebas con usuarios. El público general de 8–25 años es una decisión de alcance, no un resultado de investigación.
 
 ## 5. Arquitectura de información del ecosistema
 
@@ -75,7 +75,7 @@ El mapa comparte propuestas de conexión con la PWA, incluyendo Inicio de sesió
 
 ## 8. Interfaz y HUD del videojuego
 
-El GDD menciona el Medidor de Limpieza (%) y describe controles de teclado y táctiles, pero no define un HUD completo ni asignaciones de controles. El sketch **Nivel en juego** del mapa histórico muestra una composición horizontal con Moo-ry en el escenario, marcadores con forma de corazón, iconos en la zona superior y un símbolo de pausa. El significado exacto de los marcadores e iconos no está especificado.
+El GDD menciona el Medidor de Limpieza (%) y describe controles de teclado y táctiles, pero no define un HUD completo ni asignaciones de controles. El sketch **Nivel en juego** del mapa histórico muestra una composición horizontal con Moo-Ry en el escenario, marcadores con forma de corazón, iconos en la zona superior y un símbolo de pausa. El significado exacto de los marcadores e iconos no está especificado.
 
 El sketch **Resultados de partida** incluye el rótulo “¡Nivel completado!”, estrellas, objetos recolectados, tiempo, logros y rótulos “Reintentar” y “Continuar”. Los valores visibles en el wireframe (por ejemplo, 5/5 y 02:15) son contenido ilustrativo, no resultados, reglas de puntuación ni requisitos aprobados.
 
@@ -175,7 +175,7 @@ La existencia de una tarjeta con el título de un estado o pantalla no define la
 
 ## 14. Consistencia visual entre productos
 
-La consistencia debe conservar el universo y los recursos existentes: estética artesanal kraft/cartón, composición por capas, ambientación espacial, paletas del proyecto y personajes como Moo-ry. La PWA y Flutter comparten categorías de pantalla en el mapa histórico; sus bocetos se comparan por separado y no demuestran que deban compartir idéntica composición.
+La consistencia debe conservar el universo y los recursos existentes: estética artesanal kraft/cartón, composición por capas, ambientación espacial, paletas del proyecto y personajes como Moo-Ry. La PWA y Flutter comparten categorías de pantalla en el mapa histórico; sus bocetos se comparan por separado y no demuestran que deban compartir idéntica composición.
 
 El videojuego requiere mantener su lectura de juego y HUD sin trasladar automáticamente patrones web o móviles. La guía final de tipografía, iconografía, componentes, contraste, colores por estado y medidas aún no está documentada. Las paletas existentes no autorizan introducir el morado como color dominante.
 

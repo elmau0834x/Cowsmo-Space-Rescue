@@ -11,6 +11,7 @@ Esta carpeta describe la experiencia de usuario y navegación contempladas para 
 | Archivo | Descripción |
 |---|---|
 | [ux-y-navegacion.md](ux-y-navegacion.md) | Perfiles, arquitectura de información, navegación, catálogo de pantallas, patrones de interfaz, accesibilidad y pendientes. |
+| [pwa.md](pwa.md) | Rutas, módulos, autenticación, API, WebSocket y capacidades offline del código PWA incorporado. |
 | [README.md](README.md) | Este índice de carpeta. |
 
 No hay subcarpetas en esta ubicación.

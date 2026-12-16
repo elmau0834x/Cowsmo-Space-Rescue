@@ -6,6 +6,8 @@
 
 Esta carpeta reúne el diseño narrativo y jugable de Cowsmo: Space Rescue.
 
+El proyecto Unity fuente está en [`../../cowsmo-unity/`](../../cowsmo-unity/README.md). El GDD describe el diseño; su contenido no acredita que todas las mecánicas estén implementadas.
+
 ## Archivos
 
 | Archivo | Descripción |

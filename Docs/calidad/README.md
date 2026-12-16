@@ -11,9 +11,10 @@ Esta carpeta reúne la propuesta de verificación de Cowsmo y documenta qué evi
 | Archivo | Descripción |
 |---|---|
 | [pruebas-y-evidencias.md](pruebas-y-evidencias.md) | Alcance, estrategia por componente, casos propuestos, estado de ejecución, criterios de aceptación y pruebas pendientes. |
+| [estado-de-pruebas.md](estado-de-pruebas.md) | Inventario Backend/PWA/Flutter/Unity y resultados reales de esta revisión. |
 | [README.md](README.md) | Este índice de carpeta. |
 
-No hay subcarpetas en esta ubicación. El documento registra casos y áreas propuestos; no se localizaron resultados de pruebas ejecutadas con evidencia.
+No hay subcarpetas en esta ubicación. El repositorio incluye pruebas Backend, PWA y Flutter; Unity declara Test Framework, pero no tiene tests propios localizados. Los resultados y bloqueos por plataforma están en [estado de pruebas](estado-de-pruebas.md).
 
 ## Documentos relacionados
 

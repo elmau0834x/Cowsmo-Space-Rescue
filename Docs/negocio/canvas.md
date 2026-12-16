@@ -23,7 +23,7 @@ Las fuentes describen propuestas con distinto alcance y grado de definición. Su
 
 ## 2. Descripción del modelo de negocio
 
-La propuesta de valor se articula alrededor de una aventura 2.5D con temática ambiental. El jugador acompaña a Moo-ry en acciones de exploración, recolección y recuperación de entornos. El Canvas histórico organiza principalmente la experiencia y producción del videojuego; la articulación comercial del resto del ecosistema sigue sin definirse.
+La propuesta de valor se articula alrededor de una aventura 2.5D con temática ambiental. El jugador acompaña a Moo-Ry en acciones de exploración, recolección y recuperación de entornos. El Canvas histórico organiza principalmente la experiencia y producción del videojuego; la articulación comercial del resto del ecosistema sigue sin definirse.
 
 | Bloque del Canvas | Síntesis documentada o propuesta | Estado |
 |---|---|---|
@@ -39,7 +39,7 @@ La propuesta de valor se articula alrededor de una aventura 2.5D con temática a
 
 ## 3. Propuesta de valor
 
-La propuesta busca combinar entretenimiento con temas de reciclaje, reutilización y conservación ambiental mediante acciones dentro de la aventura. El GDD describe a Moo-ry explorando Nébularis, recolectando residuos, restaurando zonas mediante Bio-Bloom y utilizando materiales en Eco-Crafting para construir Cowsmo-1.
+La propuesta busca combinar entretenimiento con temas de reciclaje, reutilización y conservación ambiental mediante acciones dentro de la aventura. El GDD describe a Moo-Ry explorando Nébularis, recolectando residuos, restaurando zonas mediante Bio-Bloom y utilizando materiales en Eco-Crafting para construir Cowsmo-1.
 
 La transformación visual del entorno y el rescate forman parte del concepto de diseño. No se afirma que estas mecánicas estén completamente implementadas, que produzcan aprendizaje medido ni que generen un impacto ambiental directo.
 
@@ -47,11 +47,11 @@ El valor específico para la PWA y Flutter —más allá de su papel complementa
 
 ## 4. Segmentos de clientes y usuarios
 
-Las fuentes no coinciden en la delimitación del público. Los segmentos siguientes son hipótesis de diseño, no resultados de investigación de mercado.
+El público objetivo general confirmado para el proyecto es de 8 a 25 años. La segmentación del Canvas que sigue es una división interna de ese rango, no una definición de dos públicos excluyentes ni un resultado de investigación de mercado.
 
 | Grupo | Evidencia en las fuentes | Distinción y estado |
 |---|---|---|
-| Jugadores del videojuego | El GDD describe jugadores casuales de 8 a 25 años. El Canvas profesional propone 8–17 como público principal y 18–25 como secundario. El README vigente presenta el proyecto de forma amplia, sin definir un rango de edad. | Son usuarios del juego; el rango prioritario y el mercado inicial no están validados. |
+| Jugadores del videojuego | Público general de 8 a 25 años, decisión confirmada. El Canvas divide ese rango en 8–17 principal y 18–25 secundario. | La división es una propuesta interna de prioridad; su finalidad y validación comercial siguen pendientes. |
 | Usuarios de PWA y Flutter | El proyecto contempla perfiles, progreso y contenido complementario. | No se define si serán exclusivamente jugadores ni qué funciones corresponden a cada producto. |
 | Compradores | El Canvas profesional considera a adultos, madres, padres o tutores como posibles compradores de menores. | Son pagadores potenciales, no necesariamente usuarios; no se ha validado su disposición de compra. |
 | Docentes y estudiantes | Se consideran posibles participantes de evaluación y, en el Canvas gráfico, docentes interesados en el juego como recurso complementario. | No se confirma que docentes sean clientes, compradores o aliados; tampoco hay resultados de evaluación. |
@@ -111,7 +111,7 @@ Los roles, licencias de uso de recursos, disponibilidad del equipo y titularidad
 | Actividad | Relación con la propuesta | Estado |
 |---|---|---|
 | Diseño y desarrollo del videojuego | Mecánicas de exploración, recolección y recuperación ambiental descritas en el GDD. | Prototipo parcial reportado; el alcance definitivo del MVP está pendiente. |
-| Producción de niveles, arte y audio | Preparar contenido y recursos para la experiencia de Moo-ry. | Diseño documentado en parte; producción completa y derechos de uso por confirmar. |
+| Producción de niveles, arte y audio | Preparar contenido y recursos para la experiencia de Moo-Ry. | Diseño documentado en parte; producción completa y derechos de uso por confirmar. |
 | Desarrollo de PWA y aplicación móvil | Complementar el juego con información y funciones de cuenta/progreso. | Avances parciales reportados; alcance y prioridad por producto requieren definición. |
 | Backend, datos e integración | Conectar clientes y servicios compartidos según la arquitectura prevista. | Integración completa pendiente. |
 | Pruebas y validación | Revisar mecánicas, comprensión, usabilidad, interés y disposición de compra. | No se reportan resultados que validen esos aspectos. |
@@ -164,8 +164,8 @@ No están validados el calendario de lanzamiento, el contenido definitivo del MV
 
 | Riesgo o supuesto | Consecuencia posible | Estado |
 |---|---|---|
-| Diferencias en el público objetivo | La propuesta puede dirigirse a grupos distintos de los contemplados en diseño. | README vigente: descripción amplia sin rango de edad; GDD: 8–25; Canvas: 8–17 principal y 18–25 secundario. Pendiente de validar. |
-| Alcance del MVP no resuelto | No se puede precisar qué contenido y costos corresponden a la primera versión. | El GDD describe cinco macro niveles; Canvas y cronograma mencionan tres niveles para integrar. Selección pendiente. |
+| Priorización del público | La segmentación podría no representar demanda o disposición de compra. | Público general confirmado: 8–25; Canvas propone 8–17 y 18–25 como segmentos internos. La prioridad comercial no está validada. |
+| Selección de macro niveles del MVP | La estimación de contenido y costos depende de conocer los niveles incluidos. | Alcance confirmado: cinco macro niveles generales, tres en el MVP inicial y dos fuera de ese MVP. Falta identificar nominalmente cuáles tres. |
 | Alternativas de monetización incompatibles | No es posible estimar ingresos, precios o costos de distribución con una política aún no elegida. | GDD menciona cosméticos/anuncios opcionales y también pago único sin publicidad; el Canvas añade propuestas que no están aprobadas. |
 | Demanda y disposición de compra sin evidencia | El modelo podría no atraer jugadores o compradores previstos. | No se documentan estudios de mercado, encuestas, ventas ni pruebas comerciales. |
 | Costos de lanzamiento y operación no confirmados | El monto de desarrollo puede no cubrir el alcance final o gastos posteriores. | $350,000 MXN es una estimación de desarrollo y lanzamiento; operación anual pendiente y por separado. |
@@ -176,7 +176,8 @@ No están validados el calendario de lanzamiento, el contenido definitivo del MV
 
 - Acordar el público prioritario y distinguir formalmente jugadores, compradores, usuarios de la PWA/Flutter y participantes de evaluación.
 - Definir si el modelo de negocio cubrirá solo el videojuego o también las aplicaciones y servicios del ecosistema.
-- Confirmar qué tres niveles se integrarían al MVP y cómo se relacionan con los cinco macro niveles narrativos.
+- Identificar cuáles tres de los cinco macro niveles integran el MVP inicial; no confundir macro niveles con niveles jugables o actos narrativos.
+- Confirmar la finalidad de priorización de la segmentación interna 8–17 y 18–25 dentro del público general de 8–25 años.
 - Elegir, mediante validación, una estrategia de acceso y monetización; resolver la diferencia entre pago único, publicidad/cosméticos y otros escenarios.
 - Determinar precios, canales, requisitos de publicación, comisiones y gastos comerciales; no reutilizar como vigentes valores históricos no validados.
 - Precisar la propuesta de valor y las necesidades específicas de compradores, docentes y usuarios complementarios.

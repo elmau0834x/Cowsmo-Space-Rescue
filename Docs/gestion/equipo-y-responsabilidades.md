@@ -20,13 +20,13 @@ Fuentes consultadas:
 
 ## 2. Integrantes del equipo
 
-La versión anterior del README principal y las fuentes históricas consignan los mismos tres nombres. Sin embargo, difieren en las asignaciones. La siguiente tabla conserva ambas referencias sin elegir una como vigente:
+La versión anterior del README principal y las fuentes históricas consignan los mismos tres nombres, pero difieren en las asignaciones. La siguiente tabla compara esas fuentes y propone una distribución para discusión, basada únicamente en las funciones que aparecen en ellas. Las propuestas no son asignaciones vigentes y todas quedan pendientes de confirmación.
 
-| Integrante consignado | Perfil de GitHub | Versión anterior del README principal | Diagrama organizacional y fuentes históricas | Estado |
-|---|---|---|---|---|
-| Mauricio Rosales Gabriel | [@elmau0834x](https://github.com/elmau0834x) | Product Owner y Developer. | Líder de Proyecto / Programador Principal. El diagrama abrevia el nombre como “Mauricio Rosales G.” | La función de liderazgo aparece en la fuente histórica; debe confirmarse si equivale al rol actual de Product Owner y qué responsabilidades de desarrollo mantiene. |
-| Carlos Daniel García Pluma | [@DanielGarciaPluma](https://github.com/DanielGarciaPluma) | Scrum Master y Developer. | Diseñador de Niveles 2.5D / Arte y Assets. | La asignación de coordinación/desarrollo y la de diseño/arte difieren; requiere validación. |
-| Brisa Nallely García Gregorio | [@Brisgregorio](https://github.com/Brisgregorio) | Developer. | Control de Calidad (QA), pruebas en Android/PC, documentación y Jira. | La asignación genérica de desarrollo y la especialización histórica difieren; requiere validación. |
+| Integrante consignado | Perfil público consignado | Versión anterior del README principal | Diagrama organizacional y fuentes históricas | Diferencia detectada | Propuesta de responsabilidad coherente para discusión | Estado |
+|---|---|---|---|---|---|---|
+| Mauricio Rosales Gabriel | [@elmau0834x](https://github.com/elmau0834x) | Product Owner y Developer. | Líder de Proyecto / Programador Principal. El diagrama abrevia el nombre como “Mauricio Rosales G.” | Coordinación/producto y programación aparecen en ambas fuentes con etiquetas distintas; no se definen autoridad ni alcance. | Considerar una responsabilidad de coordinación de proyecto/alcance y programación principal, separando explícitamente autoridad de Product Owner y liderazgo técnico antes de asignar ambas. | Pendiente de confirmación del responsable y del integrante. |
+| Carlos Daniel García Pluma | [@DanielGarciaPluma](https://github.com/DanielGarciaPluma) | Scrum Master y Developer. | Diseñador de Niveles 2.5D / Arte y Assets. | Coordinación/desarrollo en una fuente frente a diseño de niveles/arte en otra. | Considerar diseño de niveles 2.5D y arte/assets como foco propuesto por el organigrama; confirmar por separado si conserva coordinación Scrum o tareas de desarrollo. | Pendiente de confirmación del responsable y del integrante. |
+| Brisa Nallely García Gregorio | [@Brisgregorio](https://github.com/Brisgregorio) | Developer. | Control de Calidad (QA), pruebas en Android/PC, documentación y Jira. | Desarrollo genérico frente a QA/documentación/seguimiento; no hay evidencia de pruebas ejecutadas. | Considerar QA, documentación y seguimiento de pruebas como foco propuesto por la fuente organizacional; confirmar responsabilidades y no atribuir resultados no documentados. | Pendiente de confirmación del responsable y del integrante. |
 
 Las fuentes acreditan que esos nombres aparecen en documentos del proyecto, no que las personas sigan activas, tengan una dedicación determinada o hayan aceptado las responsabilidades descritas.
 

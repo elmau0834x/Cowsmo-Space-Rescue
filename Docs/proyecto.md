@@ -1,7 +1,7 @@
-# Cowsmo: Space Rescue
+﻿# Cowsmo: Space Rescue
 
 > Documento general de referencia del proyecto.
-> Actualizado: 11 de diciembre de 2026.
+> Actualizado: 15 de diciembre de 2026.
 
 Este documento consolida la información general disponible sobre Cowsmo: Space Rescue. Distingue entre diseño documentado, tecnologías previstas, estado reportado y decisiones pendientes. La descripción de una función no implica que esté implementada ni validada.
 
@@ -13,12 +13,12 @@ Este documento consolida la información general disponible sobre Cowsmo: Space 
 | Estudio | Orbital Create |
 | Tipo de producto | Ecosistema de entretenimiento digital y educación ambiental |
 | Categoría | Videojuego de aventura y plataformas 2.5D, acompañado por productos web y móviles |
-| Plataformas contempladas | Videojuego: Windows/PC y Android. PWA: navegador web. Aplicación Flutter: dispositivos móviles; las fuentes no confirman si su destino será Android, iOS o ambos. |
-| Estado | En desarrollo. Los componentes tienen avances parciales reportados; la integración del ecosistema está pendiente. |
+| Plataformas contempladas | Videojuego: Windows/PC y Android. PWA: navegador web. Flutter incluye configuración Android; otros destinos requieren confirmación. |
+| Estado | En desarrollo. Las fuentes PWA, Flutter, Unity y Backend están presentes. Sus clientes API no se validaron end-to-end; Unity aún no sincroniza progreso ni puntuaciones. |
 
 ## 2. Descripción del proyecto
 
-**Cowsmo: Space Rescue** propone una aventura 2.5D en la que Moo-ry explora territorios afectados por la contaminación, recupera materiales y busca rescatar a sus amigos. La experiencia integra exploración, recolección y restauración ambiental dentro de la progresión del videojuego.
+**Cowsmo: Space Rescue** propone una aventura 2.5D en la que Moo-Ry explora territorios afectados por la contaminación, recupera materiales y busca rescatar a sus amigos. La experiencia integra exploración, recolección y restauración ambiental dentro de la progresión del videojuego.
 
 El proyecto contempla complementar el videojuego con una PWA y una aplicación móvil. Estos productos se plantean como parte de un mismo ecosistema, con servicios compartidos para cuentas, perfiles, progreso y contenido. Su integración completa no está terminada.
 
@@ -54,21 +54,21 @@ Estos objetivos describen el propósito del proyecto, no entregables terminados.
 
 ## 7. Público objetivo
 
-Las fuentes presentan distintos segmentos; el público definitivo aún requiere validación.
+El público objetivo general confirmado para el proyecto es de personas de **8 a 25 años**. Esta definición de alcance no representa un resultado de investigación de mercado ni valida demanda o disposición de compra.
 
 | Fuente | Público descrito | Estado |
 |---|---|---|
-| README vigente | Presenta el proyecto de forma amplia, sin definir un rango de edad prioritario. | No delimita segmentos ni edades. |
-| GDD | Jugadores casuales de 8 a 25 años con acceso a PC o dispositivos móviles | Público objetivo documentado en el diseño del videojuego; no es resultado de investigación de mercado. |
-| Canvas profesional | Propone como público principal a jugadores de 8 a 17 años y secundario a jóvenes de 18 a 25; también considera docentes y compradores adultos | Propuesta de segmentación pendiente de validación. |
+| Público general del proyecto | Personas de 8 a 25 años. | Decisión confirmada; no equivale a validación de mercado. |
+| Segmentación interna del Canvas | 8–17 como segmento principal y 18–25 como segmento secundario. | División dentro del público general; su finalidad de priorización y validación comercial siguen por confirmar. |
+| Otros grupos considerados | Docentes, estudiantes y personas adultas compradoras. | No sustituyen ni amplían por sí solos el público objetivo general de jugadores. |
 
-Debe acordarse el rango de edad prioritario y aclararse la diferencia entre jugadores, compradores, docentes y participantes en pruebas. No se dispone de datos de mercado que permitan confirmar tamaño, demanda o disposición de compra.
+Debe distinguirse entre jugadores, compradores, docentes y participantes en pruebas. No se dispone de datos de mercado que permitan confirmar tamaño, demanda o disposición de compra.
 
 ## 8. Alcance del proyecto
 
 ### Alcance conceptual
 
-- Aventura protagonizada por Moo-ry, con exploración de Nébularis, recuperación de materiales y rescate de sus amigos.
+- Aventura protagonizada por Moo-Ry, con exploración de Nébularis, recuperación de materiales y rescate de sus amigos.
 - Recuperación ambiental como parte de la progresión y presentación visual del mundo.
 - Ecosistema complementario para consultar información, perfiles, progreso y contenidos relacionados.
 
@@ -82,64 +82,64 @@ Estas funciones están descritas en fuentes de diseño o planeación. Su inclusi
 
 ### Límite del alcance
 
-El GDD presenta cinco macro niveles como estructura narrativa completa. El Canvas y el cronograma mencionan integrar tres niveles para el alcance inicial del producto. Esto podría representar una selección de la estructura completa para el MVP, no necesariamente una contradicción. Sin embargo, las fuentes no confirman cuáles serían esos tres niveles ni el tratamiento de los restantes; esa relación y el alcance definitivo del MVP quedan pendientes de validación. Las funciones de la PWA y la aplicación móvil también requieren especificación y priorización.
+El alcance general del videojuego contempla cinco macro niveles; la decisión confirmada establece que tres corresponden al MVP inicial y dos quedan fuera de ese MVP, aunque dentro del alcance general. Las fuentes disponibles no identifican cuáles son los tres macro niveles del MVP, por lo que la selección nominal sigue pendiente. Macro niveles, niveles jugables internos y secuencia narrativa no se consideran equivalentes. Las funciones de la PWA y la aplicación móvil también requieren especificación y priorización.
 
 ## 9. Ecosistema del producto
 
-El siguiente estado combina el diagnóstico compartido para el proyecto con el README. No se revalidó cada componente contra su código fuente durante la elaboración de este documento. La rama documental consultada contiene el README y recursos gráficos, por lo que no basta para certificar el estado ejecutable de todas las plataformas.
+El siguiente estado combina decisiones del responsable, documentación e inspección estática de las fuentes de Backend, PWA, Flutter y Unity. No verifica ejecución, servicios ni integración en runtime.
 
 | Componente | Propósito | Estado reportado |
 |---|---|---|
-| Videojuego | Aventura 2.5D de exploración, recolección y restauración | Prototipo jugable parcial de un nivel reportado. No acredita despliegue ni validación del producto completo; el alcance del MVP sigue pendiente. |
-| PWA | Acceso web a información, perfil y funciones complementarias | Navegación, perfil y algunas funciones parciales reportadas. No se acredita integración validada con el resto del ecosistema. |
-| Aplicación móvil Flutter | Experiencia móvil complementaria | Desarrollo inicial y pantallas parciales reportadas. El sistema operativo de destino no está confirmado. |
-| Backend y API | Servicios compartidos para clientes y datos | FastAPI reportado como funcional en un prototipo. Esto no demuestra integración completa con el videojuego, la PWA y Flutter ni un despliegue de producción. |
-| MongoDB y MySQL | Persistencia de información del ecosistema y del videojuego | Implementación parcial reportada; el modelo y la distribución de datos requieren validación. |
-| Integración | Cuentas, autenticación, datos y progreso compartidos | Integración completa entre plataformas pendiente. |
+| Videojuego | Aventura 2.5D de exploración, recolección y restauración | Proyecto Unity incorporado con escenas y scripts. No acredita despliegue ni validación del producto completo; el alcance del MVP sigue pendiente. |
+| PWA | Acceso web a información, perfil y funciones complementarias | Navegación, perfil y algunas funciones parciales reportadas. Comunicación con FastAPI confirmada por el responsable; validación técnica pendiente. |
+| Aplicación móvil Flutter | Experiencia móvil complementaria | Proyecto Flutter/Dart incorporado con configuración Android, cliente FastAPI y pruebas. Ejecución y validación técnica pendientes. |
+| Backend y API | Servicios compartidos para clientes y datos | Fuentes FastAPI y PWA/Flutter presentes; Unity consulta health y catálogo. El estado técnico requiere validación en ejecución. |
+| MongoDB Atlas y MySQL | MongoDB para documentos de cuenta y actividad; MySQL para catalogos y temporadas consultados por la API. | Conectores y consultas presentes en codigo, no ejecutados. Instalacion nueva: inicializador y seed alineados; `dbCowsmo.sql` contiene DROP y es solo un dump de referencia. | Detalles en [bases de datos](arquitectura/base-de-datos.md). |
+| Integración | PWA/FastAPI, Flutter/FastAPI y Unity/FastAPI | Clientes API presentes en tres productos, con alcances diferentes. Unity no sincroniza progreso ni puntuaciones; ninguna integración fue probada end-to-end. |
 
 ## 10. Tecnologías previstas
 
-La tabla separa la referencia tecnológica documentada, el uso en prototipos reportado y la evidencia de despliegue o validación. El estado de prototipos procede del diagnóstico del proyecto; no se revalidó cada componente contra su código fuente durante esta tarea. No se cuenta aquí con evidencia de despliegues de producción ni de validación integral del ecosistema.
+La tabla separa la referencia tecnológica, lo que muestran las fuentes incorporadas y la evidencia de validación. La inspección fue estática; no se ejecutaron productos.
 
 | Área | Selección o referencia vigente | Uso en prototipos reportado | Despliegue o validación |
 |---|---|---|---|
-| Videojuego | Unity 6 y C#; juego 2.5D; Windows/PC y Android | Prototipo parcial en Unity reportado. | Sin evidencia aquí de despliegue o validación completa. |
-| Aplicación móvil | Flutter y Dart; el sistema operativo de destino está por confirmar | Pantallas iniciales reportadas. | Sin evidencia aquí de publicación o integración validada. |
-| PWA | Stack seleccionado: React, TypeScript, Vite y Tailwind CSS. | Navegación, perfil y algunas funciones parciales reportadas; no se confirma el uso efectivo de cada tecnología en el prototipo. | Sin evidencia aquí de despliegue o integración validada. |
-| Backend y API | Python y FastAPI | FastAPI funcional en un prototipo, según el estado reportado. | No acredita integración completa ni despliegue de producción; no hay evidencia de estos estados en las fuentes consultadas. |
-| Autenticación | JWT con access token y refresh token como referencia para servicios compartidos | No se confirma su integración en los prototipos de las tres plataformas. | Integración y validación pendientes; no se afirma despliegue. |
-| Datos | MongoDB como base principal de la API y MySQL para información estructurada del videojuego | Implementación parcial reportada; no se confirma el flujo integrado entre servicios. | Modelo, distribución de entidades e integración pendientes de validación. |
+| Videojuego | Unity 6000.6.2f1 y C#; juego 2.5D; Windows/PC y Android | Proyecto fuente presente; consultas de health y catálogo. | Editor compatible no disponible; build y progreso no verificados. |
+| Aplicación móvil | Flutter/Dart; configuración Android presente | Fuentes, cliente API y pruebas presentes. | Launcher/análisis/tests bloqueados; no hay evidencia de publicación. |
+| PWA | React, TypeScript, Vite y Tailwind CSS. | Fuentes, cliente API y tests del protocolo presentes. | TypeScript y 4 tests pasaron; build Vite bloqueado por `spawn EPERM`. |
+| Backend y API | Python y FastAPI | Fuentes FastAPI presentes; rutas y configuración documentadas estáticamente. | No acredita operación en ejecución, integración completa ni despliegue productivo. |
+| Autenticación | JWT con access token y refresh token | Backend implementa emisión y renovación; validación de ejecución/seguridad pendiente. | Sin pruebas de integración ni auditoría de seguridad. |
+| Datos | MongoDB Atlas documental y MySQL relacional | Backend consulta catalogos y temporadas MySQL; instalacion nueva usa `init_mysql.sql` y `seed_mysql.sql`. | Sin ejecucion real. `dbCowsmo.sql` contiene DROP; no usar sobre datos existentes. |
 | Infraestructura | Docker; Docker Compose para desarrollo local y Google Cloud Run como destino previsto | No se confirma el uso en los prototipos consultados. | No hay evidencia aquí de un despliegue en Cloud Run ni de entornos integrados. |
 | Gestión y control de versiones | Git, GitHub, Jira y SCRUM | Documentados en el README como herramientas y metodología de trabajo. | No representan por sí mismos evidencia de despliegue o validación del producto. |
 
-El [diagrama editable vigente](recursos/diagramas/Diagrama%20de%20Arquitectura%20vigente.drawio) y su [PNG de consulta](Images/Diagrama%20de%20Arquitectura%20vigente.drawio.png) representan la arquitectura lógica prevista; no demuestran integraciones implementadas. El [JPG histórico](recursos/diagramas/Diagrama%20de%20Arquitectura.jpg) muestra una propuesta anterior con Node.js, Keycloak, Redis y alternativas de despliegue como AWS, DigitalOcean o Render. Esas tecnologías no deben tratarse como decisiones vigentes; Redis continúa como referencia presupuestaria provisional, pendiente de decisión.
+El diagrama editable vigente representa las relaciones observadas en las fuentes; no demuestra funcionamiento. Su exportación PNG es anterior a la revisión final y requiere actualización. El [JPG histórico](recursos/diagramas/Diagrama%20de%20Arquitectura.jpg) conserva Node.js, Keycloak, Redis y alternativas de despliegue anteriores; no son decisiones tecnológicas actuales. Redis permanece como referencia presupuestaria pendiente de decisión.
 
 ## 11. Identidad y concepto narrativo
 
 La dirección visual de Cowsmo se inspira en cartón corrugado, papel kraft y elementos construidos en capas, con ambientación espacial y personajes de estilo caricaturesco. Las imágenes existentes sirven como referencias visuales; no reemplazan una guía de arte completa.
 
-En el GDD, Moo-ry es una vaca aventurera originaria de Verdalia que llega a Nébularis, un planeta asociado con la explotación industrial de recursos. El rey Malkor y la reina Veyra gobiernan ese entorno; los Nebulinos son sus habitantes y aparecen sometidos a trabajos en instalaciones contaminantes. La misión de Moo-ry incluye escapar, rescatar a sus amigos y contribuir a la recuperación de Verdalia.
+En el GDD, Moo-Ry es una vaca aventurera originaria de Verdalia que llega a Nébularis, un planeta asociado con la explotación industrial de recursos. El rey Malkor y la reina Veyra gobiernan ese entorno; los Nebulinos son sus habitantes y aparecen sometidos a trabajos en instalaciones contaminantes. La misión de Moo-Ry incluye escapar, rescatar a sus amigos y contribuir a la recuperación de Verdalia. Se adopta “Moo-Ry” como forma provisional del proyecto; el GDD también contiene la variante “Moo-ry”.
 
 La Pistola de Succión permite recoger residuos; Bio-Bloom representa visualmente la restauración de zonas; y Eco-Crafting reutiliza materiales para construir la nave Cowsmo-1. Estos elementos pertenecen al diseño narrativo y mecánico y no se presentan aquí como funcionalidades completamente implementadas. Esta sección ofrece solo una síntesis; la historia completa, la secuencia narrativa y el detalle de personajes se desarrollan en el [GDD del videojuego](./videojuego/gdd.md).
 
 ## 12. Estado y limitaciones
 
-El proyecto permanece en desarrollo. Se reportan avances parciales en el prototipo del videojuego, la PWA, la aplicación Flutter, el backend y las bases de datos; la integración total y la validación del ecosistema siguen pendientes. No se incluyen resultados de pruebas, publicaciones, ventas ni mediciones de impacto.
+El proyecto permanece en desarrollo. Las fuentes Unity, PWA, Flutter y Backend están incorporadas. La inspección encontró clientes PWA/Flutter y consultas Unity de health/catálogo, pero no validó los clientes contra servicios reales; Unity no implementa autenticación ni sincronización de progreso/puntuaciones. No se incluyen resultados de publicación, ventas ni mediciones de impacto.
 
 La versión presupuestaria de trabajo presenta una **estimación de $350,000 MXN exclusivamente para desarrollo y lanzamiento**. No constituye una cotización comprobada ni un presupuesto definitivo. La operación anual está separada y queda pendiente de estimación y validación. El Canvas profesional contiene una estimación previa asociada a otro alcance; ambas fuentes deben reconciliarse sin tratar la cifra anterior como vigente.
 
 ### Decisiones y contradicciones pendientes
 
-- **Público:** el README vigente presenta el proyecto de forma amplia, sin delimitar edades; el GDD define 8–25 años y el Canvas propone una segmentación de 8–17 y 18–25.
-- **Niveles y MVP:** el GDD presenta cinco macro niveles para la estructura narrativa completa; el Canvas y el cronograma mencionan integrar tres en el alcance inicial. Podrían ser tres de los cinco, pero las fuentes no confirman cuáles ni cómo se relacionan. Debe definirse el alcance del MVP sin asumir que existe una contradicción.
-- **Calendario:** el cronograma gráfico presenta cuatro meses sin año ni leyenda, mientras el presupuesto usa un horizonte relativo de diez meses. Ninguna referencia constituye una línea base aprobada.
+- **Público:** el rango general confirmado es 8–25. La segmentación 8–17/18–25 del Canvas se conserva como división interna; su finalidad de priorización comercial no está validada.
+- **Niveles y MVP:** el alcance general incluye cinco macro niveles y el MVP inicial incluye tres; dos quedan fuera del MVP inicial. La selección nominal de esos tres requiere confirmación. El prototipo parcial reportado de un nivel no demuestra la implementación de los cinco ni del MVP completo.
+- **Calendario y presupuesto:** el periodo oficial de ejecución documentado es de cuatro meses, septiembre–diciembre, sin año confirmado. El presupuesto usa un horizonte relativo de diez meses para dimensionar fases y recursos; las fuentes no explican cómo se relaciona con el periodo oficial. Se conservan ambas referencias y queda pendiente la decisión de reprogramación o justificación.
 - **Monetización:** las páginas del GDD presentan alternativas de anuncios/cosméticos y pago único; el Canvas propone un MVP gratuito y una etapa comercial sin anuncios con precios aún no validados. No hay un modelo comercial aprobado ni ingresos demostrados.
-- **Arquitectura:** la referencia tecnológica actual contempla Unity 2.5D, la PWA con React/TypeScript/Vite/Tailwind CSS, Flutter, Python/FastAPI, MongoDB y MySQL. La selección tecnológica no demuestra su implementación ni la integración completa. El diagrama editable y el PNG muestran la arquitectura lógica prevista; el JPG conserva Node.js, Keycloak, Redis y proveedores de nube alternativos como referencia histórica. Redis no forma parte de la selección actual y sigue pendiente de decisión.
+- **Arquitectura:** las fuentes incorporan Unity 2.5D, PWA React/TypeScript/Vite/Tailwind CSS, Flutter, Python/FastAPI, MongoDB Atlas y MySQL. Los clientes API fueron inspeccionados estáticamente; no se validó su operación integrada. El diagrama actual refleja las rutas de código y sus límites; el JPG histórico conserva tecnologías alternativas que no son decisiones actuales. Redis sigue pendiente de decisión.
 - **ODS:** algunos gráficos mencionan los ODS 12, 13 y 15, pero la documentación textual aún no fundamenta esa alineación. Se mantiene como propuesta pendiente de validación.
 - **Presupuesto:** la versión de trabajo estima $350,000 MXN para desarrollo y lanzamiento; no es una cotización ni un presupuesto definitivo. La operación anual no está incluida y requiere estimación y validación. El alcance y las cifras del Canvas anterior deben reconciliarse.
-- **Roles:** el README vigente no asigna responsabilidades nominales. La versión anterior del README, el organigrama y las fuentes históricas contienen asignaciones distintas que deben confirmarse; estas deben distinguirse de los perfiles de usuario del diagrama.
+- **Roles:** las atribuciones del README histórico y del organigrama difieren. La propuesta comparativa se mantiene como pendiente de aprobación en [equipo y responsabilidades](gestion/equipo-y-responsabilidades.md); no representa asignaciones definitivas.
 - **Narrativa:** este documento mantiene una síntesis. La historia, los actos, los niveles y los personajes se desarrollan en el [GDD vigente](./videojuego/gdd.md); las decisiones pendientes allí registradas requieren validación.
-- **Evidencia técnica:** el estado parcial de los componentes es reportado; la rama documental consultada no permite comprobar por sí sola el funcionamiento, las pruebas ni la integración.
+- **Evidencia técnica:** la inspección estática de fuentes permite inventariar implementación, pero no verificar ejecución, resultados de pruebas ni funcionamiento de las integraciones.
 
 ## 13. Documentación relacionada
 
@@ -177,3 +177,8 @@ El GDD original y el Canvas profesional se consultaron en el repositorio histór
 - Definir una línea base de planificación y confirmar responsabilidades del equipo.
 - Estimar por separado los costos de operación y mantenimiento anual.
 - Ejecutar y documentar las pruebas propuestas; la documentación de calidad existe, pero no se reportan resultados de ejecución en este documento.
+# Estado de las fuentes de implementación
+
+El repositorio incluye proyectos fuente de Backend FastAPI, PWA React, Flutter/Dart y Unity/C#. Esta inspección confirma estructura, manifests, rutas y algunos clientes API; no equivale a validar compilaciones, servicios ni integración de extremo a extremo. Las ubicaciones de Flutter y Unity y sus límites se describen en los README de cada plataforma.
+
+MongoDB Atlas remains the documented choice. MySQL new installation uses `init_mysql.sql` and `seed_mysql.sql`; `dbCowsmo.sql` is a reference dump containing DROP, not a safe install procedure. See [architecture](arquitectura/arquitectura.md) and [database](arquitectura/base-de-datos.md).

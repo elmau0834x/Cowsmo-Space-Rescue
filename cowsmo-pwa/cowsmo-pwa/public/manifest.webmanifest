@@ -1,0 +1,15 @@
+{
+  "name": "Cowsmo: Space Rescue",
+  "short_name": "Cowsmo",
+  "description": "Explora, aprende y protege el universo de Cowsmo.",
+  "lang": "es-MX",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#102b45",
+  "theme_color": "#102b45",
+  "icons": [
+    { "src": "/cowsmo-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

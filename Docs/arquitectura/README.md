@@ -1,4 +1,4 @@
-# Arquitectura técnica
+﻿# Arquitectura técnica
 
 <a id="indice"></a>
 
@@ -11,9 +11,12 @@ Esta carpeta documenta la arquitectura prevista para el videojuego, la PWA, la a
 | Archivo | Descripción |
 |---|---|
 | [arquitectura.md](arquitectura.md) | Componentes, comunicación, autenticación, persistencia, sincronización, despliegue, seguridad y decisiones técnicas pendientes. |
+| [api-y-endpoints.md](api-y-endpoints.md) | Rutas HTTP/WebSocket observadas en FastAPI, acceso y autenticación. |
+| [base-de-datos.md](base-de-datos.md) | Colecciones Mongo observadas, esquema MySQL alineado para instalacion nueva, catalogo y riesgos del dump `dbCowsmo.sql`. |
+| [configuracion-y-despliegue.md](configuracion-y-despliegue.md) | Requisitos, variables (solo nombres), comandos locales y límites de despliegue. |
 | [README.md](README.md) | Este índice de carpeta. |
 
-No hay subcarpetas en esta ubicación. La arquitectura describe relaciones previstas; la integración completa no está confirmada.
+Los tres clientes fuente están incorporados. PWA y Flutter contienen clientes API; Unity consulta health y catálogo, pero su sincronización de juego está pendiente. Los contratos se inspeccionaron estáticamente; no se aprobó una prueba end-to-end.
 
 ## Recursos relacionados
 
@@ -24,3 +27,5 @@ No hay subcarpetas en esta ubicación. La arquitectura describe relaciones previ
 | Catálogo gráfico | [Recursos del proyecto](../recursos/catalogo-de-recursos.md) |
 
 [README principal](../../README.md) · [Documentación](../README.md) · [Volver al índice](#indice)
+
+[API](api-y-endpoints.md) · [Bases de datos](base-de-datos.md) · [Configuración](configuracion-y-despliegue.md)

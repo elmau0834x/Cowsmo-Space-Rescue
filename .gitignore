@@ -1,0 +1,18 @@
+# Configuración local y secretos en la raíz del repositorio
+/.env
+/.env.*
+!/.env.example
+
+# Archivos locales de herramientas en la raíz
+/.vscode/
+/.idea/
+/.DS_Store
+/Thumbs.db
+
+# Salidas temporales en la raíz
+/logs/
+/*.log
+/*.tmp
+/*.temp
+/*.swp
+/*.swo

@@ -1,6 +1,6 @@
 # Planificación y cronograma — Cowsmo: Space Rescue
 
-> Estado: síntesis de referencias de planificación. No constituye una línea base aprobada ni confirma fechas, responsables, avance porcentual o aceptación de entregables.
+> Estado: síntesis de planificación. El periodo oficial de ejecución documentado es de cuatro meses, septiembre–diciembre; no se confirmó el año ni fechas exactas. Esto no confirma que las actividades se hayan ejecutado ni que exista una línea base diaria aprobada.
 
 ## 1. Introducción
 
@@ -34,10 +34,10 @@ La planificación abarca los componentes contemplados en la documentación:
 | PWA | Producto web complementario, con funciones como perfil, progreso y contenido por especificar. | Navegación, perfil y algunas funciones parciales. |
 | Aplicación Flutter | Producto móvil complementario; sistemas operativos objetivo por confirmar. | Desarrollo inicial y pantallas parciales. |
 | Backend y API | Servicios compartidos previstos con Python/FastAPI. | Prototipo FastAPI funcional reportado; no acredita integración completa. |
-| Persistencia | MongoDB y MySQL según las responsabilidades previstas en la arquitectura. | Implementación parcial reportada; modelo y distribución por validar. |
+| Persistencia | MongoDB Atlas para documentos del ecosistema y MySQL para catalogos/temporadas segun consultas observadas. | Acceso configurado en codigo, no ejecutado; instalacion nueva mediante inicializador y seed alineados. El dump raiz contiene DROP. Detalles en [bases de datos](../arquitectura/base-de-datos.md). |
 | Integración, pruebas y lanzamiento | Cuentas, datos y progreso compartidos; pruebas de los productos y posible publicación. | Integración completa y resultados de pruebas no acreditados; lanzamiento no confirmado. |
 
-El GDD describe **cinco macro niveles** como estructura narrativa completa. El Canvas y el cronograma mencionan **tres niveles** para integrar en el MVP. La selección de esos tres niveles y su relación con los cinco queda pendiente; no se asume que todos se integrarán ni que los conteos sean necesariamente contradictorios.
+El alcance general del videojuego comprende **cinco macro niveles**. La decisión confirmada establece que **tres macro niveles** forman parte del MVP inicial y los otros dos quedan fuera de ese MVP, aunque dentro del alcance general. Falta identificar cuáles tres. No se deben confundir macro niveles con niveles jugables internos o actos narrativos.
 
 ## 4. Enfoque de trabajo y organización
 
@@ -61,15 +61,16 @@ Las etapas siguientes reúnen la secuencia del presupuesto actualizado y el alca
 
 ## 6. Cronograma general
 
-Hay dos referencias temporales distintas que no deben combinarse como si fueran un calendario vigente:
+El periodo oficial de ejecución es de cuatro meses, septiembre–diciembre; el año no está confirmado. La gráfica disponible muestra esos mismos cuatro meses, pero no identifica el año ni una leyenda suficiente para asignar fechas o avance. El presupuesto conserva un horizonte relativo de diez meses. Son referencias de distinta naturaleza y no deben combinarse como una misma duración:
 
 | Fuente | Horizonte o periodo que muestra | Interpretación y límite |
 |---|---|---|
-| [Cronograma gráfico](../recursos/diagramas/Cronograma%20del%20Proyecto.jpg) | Columnas de septiembre, octubre, noviembre y diciembre. No indica año. | La cuadrícula no incluye leyenda que explique el significado de las celdas resaltadas. Además, repite tareas de diseño y configuración. No permite inferir fechas exactas, duración contractual ni ejecución. |
-| Presupuesto actualizado | Diez meses relativos: M1 a M10. | Es un horizonte referencial pendiente de revalidación; no señala fecha de inicio ni compromiso de terminación. |
-| Canvas profesional histórico | Periodo académico septiembre–diciembre de 2026. | Corresponde al contexto de esa propuesta histórica; no demuestra que las tareas se completaran ni establece un plan futuro. |
+| Decisión oficial de ejecución | Cuatro meses: septiembre–diciembre; año no confirmado. | Periodo documentado por decisión del responsable; no acredita ejecución ni fechas exactas. |
+| [Cronograma gráfico](../recursos/diagramas/Cronograma%20del%20Proyecto.jpg) | Columnas de septiembre, octubre, noviembre y diciembre. No indica año. | Coincide con la duración/meses oficiales; la cuadrícula no explica las celdas resaltadas y repite tareas. No permite inferir fechas exactas ni avance. |
+| Presupuesto actualizado | Diez meses relativos: M1 a M10. | Referencia de dimensionamiento de fases y recursos para desarrollo/lanzamiento; no señala fechas de calendario. No está reconciliada con los cuatro meses oficiales. |
+| Canvas profesional histórico | Periodo académico septiembre–diciembre de 2026. | Es una referencia histórica con año expresado en el Canvas; no confirma que el año 2026 sea el año del periodo oficial de ejecución ni que las tareas se completaran. |
 
-El presupuesto organiza su horizonte de diez meses así:
+El presupuesto organiza su horizonte estimado de diez meses así; sus duraciones, actividades y cifras se conservan como referencia financiera de dimensionamiento y no se convierten en un nuevo periodo oficial de ejecución:
 
 | Fase relativa | Meses de referencia | Actividad planificada |
 |---|---|---|
@@ -81,7 +82,7 @@ El presupuesto organiza su horizonte de diez meses así:
 | QA, rendimiento y seguridad | M8–M9 | Ejecutar pruebas planificadas, corregir defectos y revisar compatibilidad y rendimiento. |
 | Beta, publicación y lanzamiento | M10 | Preparar piloto, aceptación, publicación y monitoreo inicial, sujeto a decisiones y alcance. |
 
-Esta secuencia es una estimación del presupuesto, no evidencia de avance ni autorización para contratar o publicar. No se asignan fechas de calendario ni porcentajes de progreso.
+Esta secuencia es una estimación del presupuesto, no evidencia de avance ni autorización para contratar o publicar. No contiene flujo de caja u horizonte de operación anual; las fuentes no explican si los diez meses estiman esfuerzo distribuido en fases más amplias, si incluyen trabajo fuera de la ejecución oficial de cuatro meses o si requieren reprogramación. El responsable debe decidir cómo reconciliar la estimación temporal, sin alterar importes ni duraciones en este documento.
 
 ## 7. Hitos y entregables
 
@@ -89,7 +90,7 @@ Los hitos siguientes son referencias de planificación. “Disponible” indica 
 
 | Hito de referencia | Evidencia o entregable esperado | Estado |
 |---|---|---|
-| Alcance y MVP definidos | Decisión documentada sobre plataformas, funcionalidades y selección de niveles. | Pendiente; la relación entre cinco macro niveles y tres para el MVP no está resuelta. |
+| Alcance y MVP definidos | Decisión documentada sobre plataformas, funcionalidades y selección de niveles. | Se confirmó el alcance de tres de cinco macro niveles para el MVP; falta registrar cuáles tres y cerrar otros aspectos funcionales. |
 | Diseño documentado | GDD, UX, arquitectura y modelo de negocio de referencia. | Documentos disponibles; no se afirma aprobación final de sus decisiones pendientes. |
 | Prototipos por producto | Incrementos verificables de Unity, PWA, Flutter, API y persistencia. | Parciales según el estado reportado; no se certifica una versión integrada. |
 | Integración entre productos | Evidencia de comunicación y coherencia de cuentas, progreso y datos entre clientes y servicios. | Pendiente; no hay integración completa confirmada. |
@@ -102,7 +103,7 @@ Las dependencias son relaciones de planificación a alto nivel; no describen con
 
 | Actividad | Requiere o depende de | Estado de la dependencia |
 |---|---|---|
-| Estimar recursos y calendario | Alcance priorizado, plataformas y MVP definidos. | Pendiente; el alcance de tres niveles no está precisado. |
+| Estimar recursos y calendario | Alcance priorizado, plataformas y selección de los tres macro niveles del MVP definidos. | Pendiente; falta identificar nominalmente los tres macro niveles. |
 | Construir productos | Requisitos y diseños suficientemente definidos para cada componente. | Los documentos de diseño existen, pero varias funciones y decisiones siguen pendientes. |
 | Integrar clientes con servicios | Componentes implementados, contratos de API y distribución de datos definidos. | Pendiente; contratos y modelo de datos no están especificados completamente. |
 | Sincronizar progreso y cuentas | Persistencia local/remota, autenticación y reglas de conflicto definidas. | Pendiente según la arquitectura. |
@@ -135,8 +136,8 @@ No se encontró un procedimiento aprobado para gestionar cambios de alcance, fec
 
 | Riesgo | Posible efecto en el plan |
 |---|---|
-| Diferencia entre cinco macro niveles y tres niveles para el MVP | Impide cerrar contenido, esfuerzo y entregables del videojuego hasta seleccionar el alcance inicial. |
-| Referencias temporales incompatibles | El gráfico muestra cuatro meses sin año; el presupuesto usa diez meses relativos. No existe una línea base común. |
+| Selección de macro niveles del MVP | El alcance está fijado en tres de cinco macro niveles; falta elegir sus nombres para cerrar contenido, esfuerzo y entregables. |
+| Diferencia entre periodo oficial y horizonte presupuestario | La ejecución está fijada en cuatro meses, septiembre–diciembre; el presupuesto estima diez meses relativos. No existe explicación que reconcilie ambos periodos. |
 | Desarrollo parcial de varios componentes | El trabajo de integración depende de completar y especificar los clientes y servicios. |
 | Contratos, autenticación y datos no definidos por completo | La integración y sincronización podrían requerir tareas adicionales al dimensionar el alcance. |
 | Roles y responsabilidades inconsistentes | No se puede atribuir con certeza la ejecución de cada actividad o hito. |
@@ -146,11 +147,10 @@ No se encontró un procedimiento aprobado para gestionar cambios de alcance, fec
 
 ## 13. Limitaciones y decisiones pendientes
 
-- No hay fechas de inicio o término aprobadas, ni se puede reconciliar el gráfico de septiembre–diciembre con la referencia de diez meses sin una nueva línea base.
-- No se confirma el año del cronograma gráfico ni el significado de sus celdas resaltadas.
-- La selección de los tres niveles del MVP, frente a los cinco macro niveles narrativos, está pendiente.
+- El periodo oficial de ejecución es de cuatro meses, septiembre–diciembre; el año y las fechas exactas no están confirmados, ni se conoce el significado de las celdas resaltadas del gráfico.
+- La selección nominal de tres macro niveles del MVP entre los cinco del alcance general está pendiente; no debe confundirse con el recuento de niveles jugables internos o actos narrativos.
 - No están cerrados el alcance funcional de PWA y Flutter, las plataformas móviles objetivo ni la integración completa.
-- La secuencia de diez meses del presupuesto es una referencia, no un compromiso; el alcance que cubriría debe validarse.
+- La estimación presupuestaria de diez meses no está reconciliada con el periodo oficial de ejecución de cuatro meses. El responsable debe confirmar qué representa el desfase o autorizar una reprogramación; no se alteran cifras ni duraciones sin esa decisión.
 - No se definen responsables, disponibilidad, cadencia de trabajo, criterios de aceptación, herramienta de seguimiento vigente ni autoridad de aprobación.
 - No se presentan porcentajes de avance, entregables aceptados, resultados de pruebas, publicaciones ni fechas cumplidas.
 - El presupuesto de $350,000 MXN es una estimación de desarrollo y lanzamiento, no un compromiso financiero; la operación anual queda fuera y pendiente de estimación.

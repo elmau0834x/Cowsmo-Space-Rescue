@@ -1,0 +1,24 @@
+.public-pages-shell{min-height:100vh}
+.public-pages-header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:22px;min-height:72px;padding:10px clamp(16px,4vw,48px);border-bottom:1px solid #e8e1d3;background:#fbf9f3;box-shadow:0 4px 16px #283b4a08}
+.public-pages-brand{display:flex;flex:0 0 auto;align-items:center;gap:9px;color:#102b45}
+.public-pages-brand-mark{display:grid;width:38px;height:38px;place-items:center;border-radius:12px;background:#f5e9d0;font-size:23px}
+.public-pages-brand b,.public-pages-brand small{display:block}
+.public-pages-brand b{font:800 19px 'Baloo 2',sans-serif}
+.public-pages-brand small{color:#84949d;font-size:8px;font-weight:900;letter-spacing:1.8px}
+.public-pages-nav{display:flex;flex:1;justify-content:center;align-items:center;gap:7px;min-width:0}
+.public-pages-nav-link{display:flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 13px;border-radius:10px;color:#667681;font-size:11px;font-weight:900;white-space:nowrap;transition:background .2s,color .2s}
+.public-pages-nav-link img{flex:0 0 18px;object-fit:contain}
+.public-pages-nav-link:hover{background:#f0eee5;color:#3e5b68}
+.public-pages-nav-link.active{background:#e8f0e6;color:#4f795a}
+.public-pages-back{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;gap:7px;min-height:40px;padding:0 13px;border:1px solid #deded5;border-radius:10px;background:#fffdf7;color:#526b7a;font-size:11px;font-weight:900}
+.public-pages-back:hover{background:#f2eee3;color:#263f53}
+.public-pages-content{padding:0 18px}
+.public-pages-content>.wiki-explorer,.public-pages-content>.standalone-page{width:min(1080px,100%);max-width:1080px;margin:0 auto;padding:30px 24px 60px}
+[data-theme="dark"] .public-pages-header{border-color:#394750;background:#202b33}
+[data-theme="dark"] .public-pages-brand{color:#e4ebef}
+[data-theme="dark"] .public-pages-brand-mark{background:#334039}
+[data-theme="dark"] .public-pages-nav-link{color:#bac6cc}
+[data-theme="dark"] .public-pages-nav-link:hover{background:#29363e;color:#eff4f6}
+[data-theme="dark"] .public-pages-nav-link.active{background:#2b4034;color:#c4e0c8}
+[data-theme="dark"] .public-pages-back{border-color:#42525d;background:#172128;color:#c1cdd3}
+@media(max-width:760px){.public-pages-header{flex-wrap:wrap;gap:9px 14px;padding:9px 14px}.public-pages-brand{margin-right:auto}.public-pages-nav{order:3;flex:0 0 100%;justify-content:flex-start;overflow-x:auto;padding-bottom:2px}.public-pages-nav-link{flex:0 0 auto;padding:0 12px}.public-pages-back{min-height:36px;padding:0 10px}.public-pages-content{padding-right:10px;padding-left:10px}.public-pages-content>.wiki-explorer,.public-pages-content>.standalone-page{padding:24px 14px 40px}}
