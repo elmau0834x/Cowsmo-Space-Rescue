@@ -1,0 +1,31 @@
+.settings-page{display:grid;gap:15px}
+.settings-shell{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:12px}
+.settings-nav{position:static;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:12px;border:1px solid #e8e1d3;border-radius:16px;background:#fffdf7;box-shadow:var(--shadow)}
+.settings-nav>.eyebrow{flex:0 0 100%;padding:2px 9px 5px}
+.settings-nav>button{display:flex;flex:1 1 0;justify-content:center;align-items:center;gap:10px;min-width:max-content;min-height:42px;padding:0 12px;border:0;border-radius:10px;background:transparent;color:#667681;text-align:center;font-size:11px;font-weight:900}
+.settings-nav>button:hover{background:#f3f2e9;color:#3e5b68}
+.settings-nav>button.active{background:#e8f0e6;color:#4f795a}
+.settings-content{min-width:0}
+.settings-section{display:grid;gap:13px}
+.settings-section-heading{padding:3px 2px 2px}
+.settings-section-heading .eyebrow{margin-bottom:4px}
+.settings-section-heading h2{margin:0 0 4px}
+.settings-section-heading p{margin:0;color:#7a878d;font-size:11px}
+.settings-section .profile-page{gap:13px}
+.settings-form{display:grid;gap:13px}
+.settings-card{display:grid;gap:15px;padding:19px}
+.settings-card-heading{display:flex;align-items:center;gap:11px;color:#65836b}
+.settings-card-heading>div{display:grid;gap:3px}
+.settings-card-heading h3{margin:0;color:#385466;font-size:15px}
+.settings-card-heading p{margin:0;color:#829096;font-size:10px}
+.settings-card>.field select,.settings-social-form>.field select{min-height:42px;padding:0 12px;border:1px solid #deded5;border-radius:10px;background:#fffefa;color:#354b59;font-size:12px}
+.settings-card>.setting-row{padding:12px 0 0;border-top:1px solid #eee8dc;border-bottom:0}
+.settings-system-checkbox{width:24px;height:24px;min-height:0;flex:0 0 24px;margin:0;cursor:pointer}
+.settings-card .switch input:focus-visible+span{outline:3px solid var(--focus-ring);outline-offset:3px}
+.settings-card .switch input:disabled+span{opacity:.55;cursor:not-allowed}
+.settings-social-form{align-items:start}
+.settings-social-form>.social-location-fields{grid-column:1/-1}
+.settings-social-form>.setting-row,.settings-social-form>.social-blocked-users,.settings-social-form>.social-settings-submit{grid-column:1/-1}
+.settings-social-form>.social-settings-submit{padding-top:5px}
+@media(max-width:760px){.settings-shell{grid-template-columns:1fr}.settings-nav{flex-wrap:nowrap;overflow-x:auto;padding:8px}.settings-nav>.eyebrow{display:none}.settings-nav>button{flex:0 0 auto;padding:0 11px}.settings-section-heading{padding:0 2px}}
+@media(max-width:500px){.settings-card{padding:15px}}
