@@ -1,0 +1,898 @@
+[
+  {
+    "_id": "cowsmo-wiki-wc-001",
+    "slug": "wc-001-verdalia",
+    "title": "Verdalia",
+    "category": "Mundos",
+    "content": "Nombre:\nVerdalia\n\nTítulo:\nEl planeta de la vida sostenible.\n\nCategoría:\nMundo principal.\n\nDescripción:\nVerdalia es el hogar de Moo-ry y sus amigos. Es un planeta lleno de vida, vegetación y recursos naturales, cuyos habitantes han desarrollado una forma de vida basada en el cuidado del medio ambiente, el reciclaje y la reutilización de materiales.\n\nCaracterísticas:\n- Vegetación abundante y bosques.\n- Cultivos e invernaderos.\n- Fuentes de agua limpias.\n- Energía solar y eólica.\n- Tecnología sostenible.\n- Sistemas de reciclaje y reutilización.\n\nHabitantes:\nHabitantes de Verdalia.\n\nImportancia en la historia:\nEs el hogar de Moo-ry y el lugar donde comienza la aventura. Sus conocimientos ambientales serán fundamentales para recuperar Nébularis.\n\nElementos relacionados:\nMoo-ry, Lumo, Tiko, Bumi y Cowsmo-1.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-001",
+      "description": "Verdalia es el hogar de Moo-ry y sus amigos. Es un planeta lleno de vida, vegetación y recursos naturales, cuyos habitantes han desarrollado una forma de vida basada en el cuidado del medio ambiente, el reciclaje y la reutilización de materiales.",
+      "type": "Mundo principal.",
+      "subtitle": "El planeta de la vida sostenible.",
+      "related_elements": "Moo-ry, Lumo, Tiko, Bumi y Cowsmo-1.",
+      "characteristics": "- Vegetación abundante y bosques.\n- Cultivos e invernaderos.\n- Fuentes de agua limpias.\n- Energía solar y eólica.\n- Tecnología sostenible.\n- Sistemas de reciclaje y reutilización.",
+      "inhabitants": "Habitantes de Verdalia."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-002",
+    "slug": "wc-002-nebularis",
+    "title": "Nébularis",
+    "category": "Mundos",
+    "content": "Nombre:\nNébularis\n\nTítulo:\nEl planeta al borde del colapso.\n\nCategoría:\nMundo principal.\n\nDescripción:\nNébularis es el hogar de los Nebulinos y Nebulos. Después de ser conquistado por el Rey Malkor y la Reina Veyra, el planeta fue transformado en un enorme centro de explotación industrial. La extracción descontrolada de recursos y la acumulación de residuos provocaron un grave deterioro ambiental.\n\nCaracterísticas:\n- Temperaturas extremas.\n- Atmósfera contaminada.\n- Lluvias ácidas.\n- Suelos erosionados y agrietados.\n- Lagos contaminados.\n- Vertederos tecnológicos.\n- Fábricas y maquinaria industrial.\n\nHabitantes:\nNebulinos y Nebulos.\n\nGobernantes:\nRey Malkor y Reina Veyra.\n\nImportancia en la historia:\nEs el escenario principal de la aventura. Moo-ry deberá sobrevivir, recuperar recursos, rescatar a sus habitantes y contribuir a su restauración.\n\nElementos relacionados:\nRecon-X, Base Central, Estación Central, Bio-Bloom y Cowsmo-1.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-002",
+      "description": "Nébularis es el hogar de los Nebulinos y Nebulos. Después de ser conquistado por el Rey Malkor y la Reina Veyra, el planeta fue transformado en un enorme centro de explotación industrial. La extracción descontrolada de recursos y la acumulación de residuos provocaron un grave deterioro ambiental.",
+      "type": "Mundo principal.",
+      "subtitle": "El planeta al borde del colapso.",
+      "related_elements": "Recon-X, Base Central, Estación Central, Bio-Bloom y Cowsmo-1.",
+      "characteristics": "- Temperaturas extremas.\n- Atmósfera contaminada.\n- Lluvias ácidas.\n- Suelos erosionados y agrietados.\n- Lagos contaminados.\n- Vertederos tecnológicos.\n- Fábricas y maquinaria industrial.",
+      "inhabitants": "Nebulinos y Nebulos."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-003",
+    "slug": "wc-003-moo-ry",
+    "title": "Moo-ry",
+    "category": "Personajes",
+    "content": "Nombre:\nMoo-ry\n\nTítulo:\nLa protectora de Verdalia.\n\nEspecie:\nVaca espacial.\n\nRol:\nProtagonista.\n\nDescripción:\nMoo-ry es una pequeña vaca espacial originaria de Verdalia. Es curiosa, valiente y tiene un gran interés por la tecnología y el cuidado ambiental. Después de ser capturada y transportada a Nébularis, deberá encontrar a sus amigos y ayudar a los habitantes del planeta.\n\nPersonalidad:\nCuriosa, perseverante, solidaria y aventurera.\n\nHabilidades:\n- Exploración.\n- Recolección de materiales.\n- Reparación de mecanismos.\n- Clasificación de residuos.\n- Resolución de puzles.\n\nEquipamiento:\n- Traje espacial.\n- Pistola de Imán.\n- Pistola de Succión.\n\nHistoria:\nSu aventura comienza cuando es capturada junto con sus amigos y termina accidentalmente en una región desconocida de Nébularis.\n\nRelaciones:\nLumo, Tiko, Bumi y los habitantes de Nébularis.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-003",
+      "description": "Moo-ry es una pequeña vaca espacial originaria de Verdalia. Es curiosa, valiente y tiene un gran interés por la tecnología y el cuidado ambiental. Después de ser capturada y transportada a Nébularis, deberá encontrar a sus amigos y ayudar a los habitantes del planeta.",
+      "subtitle": "La protectora de Verdalia.",
+      "species": "Vaca espacial.",
+      "story_role": "Protagonista.",
+      "personality": "Curiosa, perseverante, solidaria y aventurera.",
+      "abilities": "- Exploración.\n- Recolección de materiales.\n- Reparación de mecanismos.\n- Clasificación de residuos.\n- Resolución de puzles.",
+      "equipment": "- Traje espacial.\n- Pistola de Imán.\n- Pistola de Succión.",
+      "background": "Su aventura comienza cuando es capturada junto con sus amigos y termina accidentalmente en una región desconocida de Nébularis.",
+      "relationships": "Lumo, Tiko, Bumi y los habitantes de Nébularis."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-004",
+    "slug": "wc-004-lumo",
+    "title": "Lumo",
+    "category": "Personajes",
+    "content": "Nombre:\nLumo\n\nTítulo:\nEl amigo de la naturaleza.\n\nEspecie:\nHabitante de Verdalia.\n\nRol:\nAmigo de Moo-ry.\n\nDescripción:\nLumo es uno de los tres amigos de Moo-ry. Su función dentro del grupo está relacionada con la agricultura, los cultivos y la conservación de la naturaleza.\n\nEspecialidad:\nAgricultura y recuperación vegetal.\n\nPersonalidad:\nPendiente de definir.\n\nHabilidades:\nConocimientos sobre cultivos, vegetación y conservación de recursos naturales.\n\nHistoria:\nEs capturado junto con Moo-ry y sus amigos. Durante el transporte espacial termina separado de ellos y posteriormente es encontrado en la Estación Central.\n\nRelaciones:\nMoo-ry, Tiko y Bumi.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-004",
+      "description": "Lumo es uno de los tres amigos de Moo-ry. Su función dentro del grupo está relacionada con la agricultura, los cultivos y la conservación de la naturaleza.",
+      "subtitle": "El amigo de la naturaleza.",
+      "species": "Habitante de Verdalia.",
+      "story_role": "Amigo de Moo-ry.",
+      "personality": "Pendiente de definir.",
+      "abilities": "Conocimientos sobre cultivos, vegetación y conservación de recursos naturales.",
+      "background": "Es capturado junto con Moo-ry y sus amigos. Durante el transporte espacial termina separado de ellos y posteriormente es encontrado en la Estación Central.",
+      "relationships": "Moo-ry, Tiko y Bumi."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-005",
+    "slug": "wc-005-tiko",
+    "title": "Tiko",
+    "category": "Personajes",
+    "content": "Nombre:\nTiko\n\nTítulo:\nEl experto tecnológico.\n\nEspecie:\nHabitante de Verdalia.\n\nRol:\nAmigo de Moo-ry.\n\nDescripción:\nTiko es uno de los mejores amigos de Moo-ry. Su especialidad está relacionada con la tecnología, la reparación de dispositivos y el funcionamiento de mecanismos.\n\nEspecialidad:\nReparación tecnológica.\n\nPersonalidad:\nPendiente de definir.\n\nHabilidades:\nConocimientos sobre circuitos, dispositivos y componentes tecnológicos.\n\nHistoria:\nEs capturado junto con sus amigos y termina separado de ellos durante el accidente de transporte. Moo-ry lo encuentra posteriormente en la Estación Central.\n\nRelaciones:\nMoo-ry, Lumo y Bumi.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-005",
+      "description": "Tiko es uno de los mejores amigos de Moo-ry. Su especialidad está relacionada con la tecnología, la reparación de dispositivos y el funcionamiento de mecanismos.",
+      "subtitle": "El experto tecnológico.",
+      "species": "Habitante de Verdalia.",
+      "story_role": "Amigo de Moo-ry.",
+      "personality": "Pendiente de definir.",
+      "abilities": "Conocimientos sobre circuitos, dispositivos y componentes tecnológicos.",
+      "background": "Es capturado junto con sus amigos y termina separado de ellos durante el accidente de transporte. Moo-ry lo encuentra posteriormente en la Estación Central.",
+      "relationships": "Moo-ry, Lumo y Bumi."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-006",
+    "slug": "wc-006-bumi",
+    "title": "Bumi",
+    "category": "Personajes",
+    "content": "Nombre:\nBumi\n\nTítulo:\nEl constructor del equipo.\n\nEspecie:\nHabitante de Verdalia.\n\nRol:\nAmigo de Moo-ry.\n\nDescripción:\nBumi es el tercer amigo de Moo-ry. Su especialidad está relacionada con la construcción, el aprovechamiento de materiales y la reutilización de estructuras.\n\nEspecialidad:\nConstrucción y reutilización.\n\nPersonalidad:\nPendiente de definir.\n\nHabilidades:\nConocimientos sobre estructuras, ensamblaje y aprovechamiento de materiales.\n\nHistoria:\nEs capturado junto con Moo-ry y los demás. Después de caer en una región diferente de Nébularis, termina prisionero en la Estación Central.\n\nRelaciones:\nMoo-ry, Lumo y Tiko.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-006",
+      "description": "Bumi es el tercer amigo de Moo-ry. Su especialidad está relacionada con la construcción, el aprovechamiento de materiales y la reutilización de estructuras.",
+      "subtitle": "El constructor del equipo.",
+      "species": "Habitante de Verdalia.",
+      "story_role": "Amigo de Moo-ry.",
+      "personality": "Pendiente de definir.",
+      "abilities": "Conocimientos sobre estructuras, ensamblaje y aprovechamiento de materiales.",
+      "background": "Es capturado junto con Moo-ry y los demás. Después de caer en una región diferente de Nébularis, termina prisionero en la Estación Central.",
+      "relationships": "Moo-ry, Lumo y Tiko."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-007",
+    "slug": "wc-007-rey-malkor",
+    "title": "Rey Malkor",
+    "category": "Personajes",
+    "content": "Nombre:\nRey Malkor\n\nTítulo:\nEl gobernante de la explotación.\n\nEspecie:\nGato.\n\nRol:\nAntagonista.\n\nDescripción:\nMalkor es uno de los gobernantes que conquistaron Nébularis. Su ambición consiste en extraer la mayor cantidad posible de recursos y aumentar continuamente la producción industrial, sin considerar las consecuencias ambientales.\n\nPersonalidad:\nAmbicioso, dominante y autoritario.\n\nObjetivo:\nAcumular recursos y mantener la producción industrial.\n\nAcciones:\n- Explotación de recursos naturales.\n- Control de las instalaciones industriales.\n- Captura de habitantes de Verdalia.\n- Envío de residuos a otros planetas.\n\nHistoria:\nSus decisiones contribuyen directamente al deterioro de Nébularis.\n\nApariciones:\nHologramas, grabaciones y registros.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-007",
+      "description": "Malkor es uno de los gobernantes que conquistaron Nébularis. Su ambición consiste en extraer la mayor cantidad posible de recursos y aumentar continuamente la producción industrial, sin considerar las consecuencias ambientales.",
+      "subtitle": "El gobernante de la explotación.",
+      "species": "Gato.",
+      "story_role": "Antagonista.",
+      "personality": "Ambicioso, dominante y autoritario.",
+      "background": "Sus decisiones contribuyen directamente al deterioro de Nébularis."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-008",
+    "slug": "wc-008-reina-veyra",
+    "title": "Reina Veyra",
+    "category": "Personajes",
+    "content": "Nombre:\nReina Veyra\n\nTítulo:\nLa controladora industrial.\n\nEspecie:\nGata.\n\nRol:\nAntagonista.\n\nDescripción:\nVeyra es la gobernante que acompaña a Malkor en la conquista de Nébularis. Su principal interés es controlar las instalaciones industriales, optimizar la producción y acumular recursos, incluso cuando esto implica perjudicar a los habitantes y al medio ambiente.\n\nPersonalidad:\nCalculadora, controladora y autoritaria.\n\nObjetivo:\nMantener el control de la infraestructura industrial y sus recursos.\n\nAcciones:\n- Administración de fábricas.\n- Control de sistemas automatizados.\n- Organización del procesamiento de residuos.\n- Explotación de los habitantes.\n\nHistoria:\nSus decisiones forman parte de las causas del deterioro ambiental y social de Nébularis.\n\nApariciones:\nHologramas, grabaciones y registros.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-008",
+      "description": "Veyra es la gobernante que acompaña a Malkor en la conquista de Nébularis. Su principal interés es controlar las instalaciones industriales, optimizar la producción y acumular recursos, incluso cuando esto implica perjudicar a los habitantes y al medio ambiente.",
+      "subtitle": "La controladora industrial.",
+      "species": "Gata.",
+      "story_role": "Antagonista.",
+      "personality": "Calculadora, controladora y autoritaria.",
+      "background": "Sus decisiones forman parte de las causas del deterioro ambiental y social de Nébularis."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-009",
+    "slug": "wc-009-nibi",
+    "title": "Nibi",
+    "category": "Personajes",
+    "content": "Nombre:\nNibi\n\nTítulo:\nEl inventor de Nébularis.\n\nEspecie:\nNebulino.\n\nRol:\nPersonaje secundario aliado.\n\nDescripción:\nNibi es un habitante de Nébularis especializado en tecnología e invención. Representa el conocimiento técnico de los Nebulinos y su capacidad para desarrollar soluciones utilizando materiales disponibles.\n\nEspecialidad:\nCircuitos, dispositivos y tecnología.\n\nFunción narrativa:\nPuede ayudar a Moo-ry a comprender el funcionamiento de los sistemas tecnológicos del planeta.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-009",
+      "description": "Nibi es un habitante de Nébularis especializado en tecnología e invención. Representa el conocimiento técnico de los Nebulinos y su capacidad para desarrollar soluciones utilizando materiales disponibles.",
+      "subtitle": "El inventor de Nébularis.",
+      "species": "Nebulino.",
+      "story_role": "Personaje secundario aliado.",
+      "editorial_note": "Personaje secundario y detalles pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-010",
+    "slug": "wc-010-kiro",
+    "title": "Kiro",
+    "category": "Personajes",
+    "content": "Nombre:\nKiro\n\nTítulo:\nEl explorador de Nébularis.\n\nEspecie:\nNebulino.\n\nRol:\nPersonaje secundario aliado.\n\nDescripción:\nKiro es un Nebulino especializado en exploración y rastreo. Conoce diferentes regiones del planeta y puede identificar rutas, recursos y lugares de interés.\n\nEspecialidad:\nExploración y rastreo.\n\nFunción narrativa:\nPuede orientar a Moo-ry y proporcionarle información sobre las regiones de Nébularis.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-010",
+      "description": "Kiro es un Nebulino especializado en exploración y rastreo. Conoce diferentes regiones del planeta y puede identificar rutas, recursos y lugares de interés.",
+      "subtitle": "El explorador de Nébularis.",
+      "species": "Nebulino.",
+      "story_role": "Personaje secundario aliado.",
+      "editorial_note": "Personaje secundario y detalles pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-011",
+    "slug": "wc-011-boro",
+    "title": "Boro",
+    "category": "Personajes",
+    "content": "Nombre:\nBoro\n\nTítulo:\nEl constructor de Nébularis.\n\nEspecie:\nNebulo.\n\nRol:\nPersonaje secundario aliado.\n\nDescripción:\nBoro es un habitante de Nébularis especializado en construcción y reparación de estructuras. Su experiencia puede contribuir a recuperar instalaciones y reconstruir espacios dañados.\n\nEspecialidad:\nConstrucción y reparación.\n\nFunción narrativa:\nRepresenta la capacidad de los Nebulos para reconstruir su entorno.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-011",
+      "description": "Boro es un habitante de Nébularis especializado en construcción y reparación de estructuras. Su experiencia puede contribuir a recuperar instalaciones y reconstruir espacios dañados.",
+      "subtitle": "El constructor de Nébularis.",
+      "species": "Nebulo.",
+      "story_role": "Personaje secundario aliado.",
+      "editorial_note": "Personaje secundario y detalles pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-012",
+    "slug": "wc-012-duma",
+    "title": "Duma",
+    "category": "Personajes",
+    "content": "Nombre:\nDuma\n\nTítulo:\nEl guardián de Nébularis.\n\nEspecie:\nNebulo.\n\nRol:\nPersonaje secundario aliado.\n\nDescripción:\nDuma es un Nebulo que destaca por su función de protección, organización y coordinación de los habitantes de Nébularis.\n\nEspecialidad:\nProtección y organización comunitaria.\n\nFunción narrativa:\nRepresenta la unión y colaboración de los habitantes durante la recuperación del planeta.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-012",
+      "description": "Duma es un Nebulo que destaca por su función de protección, organización y coordinación de los habitantes de Nébularis.",
+      "subtitle": "El guardián de Nébularis.",
+      "species": "Nebulo.",
+      "story_role": "Personaje secundario aliado.",
+      "editorial_note": "Personaje secundario y detalles pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-013",
+    "slug": "wc-013-recon-x",
+    "title": "Recon-X",
+    "category": "Personajes",
+    "content": "Nombre:\nRecon-X\n\nTítulo:\nEl guardián de la Base Central.\n\nEspecie:\nMáquina industrial automatizada.\n\nRol:\nEnemigo principal del nivel 5.\n\nDescripción:\nRecon-X es un guardián mecánico encargado de proteger los sistemas de procesamiento de la Base Central. Continúa ejecutando sus protocolos de seguridad de manera automática.\n\nAtaques establecidos:\n1. Embestida: arremete contra Moo-ry y puede destruir estructuras.\n2. Disparo: utiliza una pistola integrada.\n3. Impacto de área: golpea el suelo y genera una onda expansiva.\n\nUbicación:\nBase Central.\n\nImportancia:\nImpide que Moo-ry acceda a la maquinaria necesaria para continuar la fabricación del Cowsmo-1.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-013",
+      "description": "Recon-X es un guardián mecánico encargado de proteger los sistemas de procesamiento de la Base Central. Continúa ejecutando sus protocolos de seguridad de manera automática.",
+      "subtitle": "El guardián de la Base Central.",
+      "location": "Base Central.",
+      "species": "Máquina industrial automatizada.",
+      "story_role": "Enemigo principal del nivel 5."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-014",
+    "slug": "wc-014-primeros-pasos",
+    "title": "Primeros pasos",
+    "category": "Insignias",
+    "content": "Categoría:\nExploración.\n\nDescripción:\nReconoce el primer contacto de Moo-ry con Nébularis.\n\nRequisito:\nCompletar el primer nivel.\n\nNivel relacionado:\nNivel 1.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-014",
+      "description": "Reconoce el primer contacto de Moo-ry con Nébularis.",
+      "requirement": "Completar el primer nivel.",
+      "related_level": "Nivel 1.",
+      "type": "Exploración.",
+      "editorial_note": "Insignia y requisitos propuestos; pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-015",
+    "slug": "wc-015-explorador-espacial",
+    "title": "Explorador espacial",
+    "category": "Insignias",
+    "content": "Categoría:\nExploración.\n\nDescripción:\nReconoce la capacidad de explorar instalaciones desconocidas.\n\nRequisito:\nDescubrir los sectores principales del laboratorio.\n\nNivel relacionado:\nNivel 2.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-015",
+      "description": "Reconoce la capacidad de explorar instalaciones desconocidas.",
+      "requirement": "Descubrir los sectores principales del laboratorio.",
+      "related_level": "Nivel 2.",
+      "type": "Exploración.",
+      "editorial_note": "Insignia y requisitos propuestos; pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-016",
+    "slug": "wc-016-maestro-del-reciclaje",
+    "title": "Maestro del reciclaje",
+    "category": "Insignias",
+    "content": "Categoría:\nMedio ambiente.\n\nDescripción:\nRepresenta el aprovechamiento responsable de los residuos.\n\nRequisito:\nCompletar la clasificación de materiales del vertedero.\n\nNivel relacionado:\nNivel 3.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-016",
+      "description": "Representa el aprovechamiento responsable de los residuos.",
+      "requirement": "Completar la clasificación de materiales del vertedero.",
+      "related_level": "Nivel 3.",
+      "type": "Medio ambiente.",
+      "editorial_note": "Insignia y requisitos propuestos; pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-017",
+    "slug": "wc-017-guardian-del-agua",
+    "title": "Guardián del agua",
+    "category": "Insignias",
+    "content": "Categoría:\nMedio ambiente.\n\nDescripción:\nReconoce los esfuerzos para recuperar los recursos hídricos.\n\nRequisito:\nLimpiar el lago y reactivar la presa.\n\nNivel relacionado:\nNivel 4.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-017",
+      "description": "Reconoce los esfuerzos para recuperar los recursos hídricos.",
+      "requirement": "Limpiar el lago y reactivar la presa.",
+      "related_level": "Nivel 4.",
+      "type": "Medio ambiente.",
+      "editorial_note": "Insignia y requisitos propuestos; pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-018",
+    "slug": "wc-018-domador-de-maquinas",
+    "title": "Domador de máquinas",
+    "category": "Insignias",
+    "content": "Categoría:\nDesafío.\n\nDescripción:\nReconoce la superación de los sistemas de seguridad de la Base Central.\n\nRequisito:\nDerrotar a Recon-X.\n\nNivel relacionado:\nNivel 5.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-018",
+      "description": "Reconoce la superación de los sistemas de seguridad de la Base Central.",
+      "requirement": "Derrotar a Recon-X.",
+      "related_level": "Nivel 5.",
+      "type": "Desafío.",
+      "editorial_note": "Insignia y requisitos propuestos; pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-019",
+    "slug": "wc-019-ingeniero-espacial",
+    "title": "Ingeniero espacial",
+    "category": "Insignias",
+    "content": "Categoría:\nConstrucción.\n\nDescripción:\nRepresenta la creatividad y el aprovechamiento de materiales para construir tecnología.\n\nRequisito:\nConstruir el Cowsmo-1.\n\nNivel relacionado:\nNivel 6.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-019",
+      "description": "Representa la creatividad y el aprovechamiento de materiales para construir tecnología.",
+      "requirement": "Construir el Cowsmo-1.",
+      "related_level": "Nivel 6.",
+      "type": "Construcción.",
+      "editorial_note": "Insignia y requisitos propuestos; pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-020",
+    "slug": "wc-020-heroe-del-rescate",
+    "title": "Héroe del rescate",
+    "category": "Insignias",
+    "content": "Categoría:\nRescate.\n\nDescripción:\nReconoce la liberación de los prisioneros de Nébularis.\n\nRequisito:\nLiberar a los amigos de Moo-ry y a los habitantes.\n\nNivel relacionado:\nNivel 7.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-020",
+      "description": "Reconoce la liberación de los prisioneros de Nébularis.",
+      "requirement": "Liberar a los amigos de Moo-ry y a los habitantes.",
+      "related_level": "Nivel 7.",
+      "type": "Rescate.",
+      "editorial_note": "Insignia y requisitos propuestos; pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-021",
+    "slug": "wc-021-corazon-de-verdalia",
+    "title": "Corazón de Verdalia",
+    "category": "Insignias",
+    "content": "Categoría:\nEspecial.\n\nDescripción:\nRepresenta el compromiso con el cuidado de los ecosistemas.\n\nRequisito:\nCompletar la historia principal.\n\nActo relacionado:\nActo 14.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-021",
+      "description": "Representa el compromiso con el cuidado de los ecosistemas.",
+      "requirement": "Completar la historia principal.",
+      "type": "Especial.",
+      "editorial_note": "Insignia y requisitos propuestos; pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-022",
+    "slug": "wc-022-restaurador-de-nebularis",
+    "title": "Restaurador de Nébularis",
+    "category": "Insignias",
+    "content": "Categoría:\nEspecial.\n\nDescripción:\nReconoce la recuperación ambiental y la colaboración entre especies.\n\nRequisito:\nCompletar la secuencia de restauración de Nébularis.\n\nActo relacionado:\nActo 14.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-022",
+      "description": "Reconoce la recuperación ambiental y la colaboración entre especies.",
+      "requirement": "Completar la secuencia de restauración de Nébularis.",
+      "type": "Especial.",
+      "editorial_note": "Insignia y requisitos propuestos; pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-023",
+    "slug": "wc-023-nebularis-un-planeta-al-borde-del-colapso",
+    "title": "Nivel 01 — Nébularis: Un planeta al borde del colapso",
+    "category": "Niveles",
+    "content": "Número:\n01.\n\nActo:\n05.\n\nTipo:\nSupervivencia y exploración.\n\nUbicación:\nRegión desolada de Nébularis.\n\nDescripción:\nMoo-ry despierta en un planeta desconocido, rodeado de contaminación, temperaturas extremas y terrenos peligrosos. Debe encontrar un refugio y comenzar a explorar el territorio.\n\nObjetivo principal:\nEncontrar una zona segura.\n\nObjetivos secundarios:\n- Explorar los alrededores del aterrizaje.\n- Evitar las zonas de calor extremo.\n- Superar grietas y derrumbes.\n- Recuperar piezas metálicas.\n\nMecánicas:\n- Exploración.\n- Supervivencia.\n- Saltos y desplazamiento.\n- Uso de la Pistola de Imán.\n- Protección contra condiciones ambientales.\n\nPeligros:\nLluvia ácida, grietas, derrumbes y calor extremo.\n\nRecompensa:\nAcceso al laboratorio abandonado.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-023",
+      "description": "Moo-ry despierta en un planeta desconocido, rodeado de contaminación, temperaturas extremas y terrenos peligrosos. Debe encontrar un refugio y comenzar a explorar el territorio.",
+      "type": "Supervivencia y exploración.",
+      "location": "Región desolada de Nébularis.",
+      "primary_objective": "Encontrar una zona segura.",
+      "secondary_objectives": "- Explorar los alrededores del aterrizaje.\n- Evitar las zonas de calor extremo.\n- Superar grietas y derrumbes.\n- Recuperar piezas metálicas.",
+      "mechanics": "- Exploración.\n- Supervivencia.\n- Saltos y desplazamiento.\n- Uso de la Pistola de Imán.\n- Protección contra condiciones ambientales.",
+      "rewards": "Acceso al laboratorio abandonado.",
+      "number": "01"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-024",
+    "slug": "wc-024-el-laboratorio-abandonado",
+    "title": "Nivel 02 — El laboratorio abandonado",
+    "category": "Niveles",
+    "content": "Número:\n02.\n\nActo:\n06.\n\nTipo:\nExploración y puzles tecnológicos.\n\nUbicación:\nLaboratorio científico de Nébularis.\n\nDescripción:\nMoo-ry descubre un antiguo laboratorio que contiene registros, planos y tecnología abandonada. Para acceder a sus conocimientos tendrá que reparar los sistemas y recuperar la energía de la instalación.\n\nObjetivo principal:\nRecuperar los planos y conocimientos científicos.\n\nObjetivos secundarios:\n- Explorar las salas del laboratorio.\n- Activar terminales.\n- Reparar circuitos.\n- Recuperar documentos científicos.\n- Desbloquear el archivo central.\n\nMecánicas:\n- Manipulación de objetos.\n- Resolución de circuitos.\n- Activación de terminales.\n- Reparación de mecanismos.\n- Exploración de instalaciones.\n\nPeligros:\nMaquinaria dañada, zonas sin energía y mecanismos bloqueados.\n\nRecompensa:\nPlanos y recetas de fabricación.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-024",
+      "description": "Moo-ry descubre un antiguo laboratorio que contiene registros, planos y tecnología abandonada. Para acceder a sus conocimientos tendrá que reparar los sistemas y recuperar la energía de la instalación.",
+      "type": "Exploración y puzles tecnológicos.",
+      "location": "Laboratorio científico de Nébularis.",
+      "primary_objective": "Recuperar los planos y conocimientos científicos.",
+      "secondary_objectives": "- Explorar las salas del laboratorio.\n- Activar terminales.\n- Reparar circuitos.\n- Recuperar documentos científicos.\n- Desbloquear el archivo central.",
+      "mechanics": "- Manipulación de objetos.\n- Resolución de circuitos.\n- Activación de terminales.\n- Reparación de mecanismos.\n- Exploración de instalaciones.",
+      "rewards": "Planos y recetas de fabricación.",
+      "number": "02"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-025",
+    "slug": "wc-025-el-vertedero-tecnologico",
+    "title": "Nivel 03 — El vertedero tecnológico",
+    "category": "Niveles",
+    "content": "Número:\n03.\n\nActo:\n07.\n\nTipo:\nRecolección y clasificación.\n\nUbicación:\nVertedero tecnológico de Nébularis.\n\nDescripción:\nMoo-ry llega a una enorme zona cubierta de residuos tecnológicos. Entre los materiales abandonados existen componentes que todavía pueden aprovecharse para fabricar herramientas y reparar instalaciones.\n\nObjetivo principal:\nRecuperar y clasificar materiales reutilizables.\n\nObjetivos secundarios:\n- Recolectar piezas.\n- Identificar materiales.\n- Separar residuos por categorías.\n- Utilizar los contenedores correspondientes.\n- Recuperar componentes tecnológicos.\n\nMecánicas:\n- Recolección.\n- Clasificación.\n- Inventario de materiales.\n- Manipulación magnética.\n- Transporte de recursos.\n\nPeligros:\nMontañas inestables de chatarra y maquinaria transportadora.\n\nRecompensa:\nComponentes y materiales para fabricar filtros y estructuras.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-025",
+      "description": "Moo-ry llega a una enorme zona cubierta de residuos tecnológicos. Entre los materiales abandonados existen componentes que todavía pueden aprovecharse para fabricar herramientas y reparar instalaciones.",
+      "type": "Recolección y clasificación.",
+      "location": "Vertedero tecnológico de Nébularis.",
+      "primary_objective": "Recuperar y clasificar materiales reutilizables.",
+      "secondary_objectives": "- Recolectar piezas.\n- Identificar materiales.\n- Separar residuos por categorías.\n- Utilizar los contenedores correspondientes.\n- Recuperar componentes tecnológicos.",
+      "mechanics": "- Recolección.\n- Clasificación.\n- Inventario de materiales.\n- Manipulación magnética.\n- Transporte de recursos.",
+      "rewards": "Componentes y materiales para fabricar filtros y estructuras.",
+      "number": "03"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-026",
+    "slug": "wc-026-el-lago-contaminado-y-la-presa-olvidada",
+    "title": "Nivel 04 — El lago contaminado y la presa olvidada",
+    "category": "Niveles",
+    "content": "Número:\n04.\n\nActo:\n08.\n\nTipo:\nLimpieza y recuperación energética.\n\nUbicación:\nLago contaminado y presa hidroeléctrica.\n\nDescripción:\nMoo-ry descubre un lago contaminado y una presa fuera de funcionamiento. Tendrá que recuperar los sistemas de filtración, limpiar el agua y reparar los mecanismos para reactivar la generación hidroeléctrica.\n\nObjetivo principal:\nRecuperar el lago y reactivar la presa.\n\nObjetivos secundarios:\n- Retirar residuos.\n- Limpiar las zonas contaminadas.\n- Reparar tuberías.\n- Instalar filtros.\n- Activar las turbinas.\n\nMecánicas:\n- Pistola de Imán.\n- Pistola de Succión.\n- Limpieza de residuos.\n- Reparación de mecanismos.\n- Control de compuertas.\n\nPeligros:\nSustancias contaminantes, estructuras dañadas y mecanismos hidráulicos.\n\nRecompensa:\nPistola de Succión y recuperación de energía hidroeléctrica.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-026",
+      "description": "Moo-ry descubre un lago contaminado y una presa fuera de funcionamiento. Tendrá que recuperar los sistemas de filtración, limpiar el agua y reparar los mecanismos para reactivar la generación hidroeléctrica.",
+      "type": "Limpieza y recuperación energética.",
+      "location": "Lago contaminado y presa hidroeléctrica.",
+      "primary_objective": "Recuperar el lago y reactivar la presa.",
+      "secondary_objectives": "- Retirar residuos.\n- Limpiar las zonas contaminadas.\n- Reparar tuberías.\n- Instalar filtros.\n- Activar las turbinas.",
+      "mechanics": "- Pistola de Imán.\n- Pistola de Succión.\n- Limpieza de residuos.\n- Reparación de mecanismos.\n- Control de compuertas.",
+      "rewards": "Pistola de Succión y recuperación de energía hidroeléctrica.",
+      "number": "04"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-027",
+    "slug": "wc-027-la-base-central-y-recon-x",
+    "title": "Nivel 05 — La Base Central y Recon-X",
+    "category": "Niveles",
+    "content": "Número:\n05.\n\nActo:\n09.\n\nTipo:\nPlataformas, maquinaria y combate.\n\nUbicación:\nBase Central.\n\nDescripción:\nMoo-ry llega a una instalación industrial donde los residuos son transportados, triturados y compactados. Para acceder a la maquinaria de fabricación tendrá que superar los sistemas de seguridad protegidos por Recon-X.\n\nObjetivo principal:\nSuperar a Recon-X y acceder a la maquinaria central.\n\nObjetivos secundarios:\n- Atravesar las cintas transportadoras.\n- Evitar las trituradoras.\n- Manipular mecanismos industriales.\n- Acceder al área de seguridad.\n- Superar al guardián mecánico.\n\nMecánicas:\n- Plataformas móviles.\n- Manipulación magnética.\n- Succión de residuos compatibles.\n- Interacción con maquinaria.\n- Combate contra Recon-X.\n\nPeligros:\nTrituradoras, prensas, cintas transportadoras y ataques de Recon-X.\n\nRecompensa:\nAcceso a los sistemas de procesamiento y fabricación.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-027",
+      "description": "Moo-ry llega a una instalación industrial donde los residuos son transportados, triturados y compactados. Para acceder a la maquinaria de fabricación tendrá que superar los sistemas de seguridad protegidos por Recon-X.",
+      "type": "Plataformas, maquinaria y combate.",
+      "location": "Base Central.",
+      "primary_objective": "Superar a Recon-X y acceder a la maquinaria central.",
+      "secondary_objectives": "- Atravesar las cintas transportadoras.\n- Evitar las trituradoras.\n- Manipular mecanismos industriales.\n- Acceder al área de seguridad.\n- Superar al guardián mecánico.",
+      "mechanics": "- Plataformas móviles.\n- Manipulación magnética.\n- Succión de residuos compatibles.\n- Interacción con maquinaria.\n- Combate contra Recon-X.",
+      "rewards": "Acceso a los sistemas de procesamiento y fabricación.",
+      "number": "05"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-028",
+    "slug": "wc-028-construyendo-el-cowsmo-1",
+    "title": "Nivel 06 — Construyendo el Cowsmo-1",
+    "category": "Niveles",
+    "content": "Número:\n06.\n\nActo:\n10.\n\nTipo:\nConstrucción y fabricación.\n\nUbicación:\nTaller de fabricación de Nébularis.\n\nDescripción:\nMoo-ry utiliza los materiales recuperados y los planos científicos para construir una nave espacial que le permita llegar a la Estación Central y rescatar a sus amigos.\n\nObjetivo principal:\nFabricar y ensamblar el Cowsmo-1.\n\nObjetivos secundarios:\n- Procesar materiales.\n- Fabricar componentes.\n- Construir los módulos.\n- Instalar los sistemas de navegación.\n- Preparar el combustible.\n- Realizar pruebas de funcionamiento.\n\nMecánicas:\n- Fabricación modular.\n- Administración de recursos.\n- Procesamiento de materiales.\n- Uso de la Eco-Refinadora.\n- Ensamblaje de componentes.\n\nPeligros:\nRecursos insuficientes y mecanismos de fabricación dañados.\n\nRecompensa:\nCowsmo-1 listo para el viaje.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-028",
+      "description": "Moo-ry utiliza los materiales recuperados y los planos científicos para construir una nave espacial que le permita llegar a la Estación Central y rescatar a sus amigos.",
+      "type": "Construcción y fabricación.",
+      "location": "Taller de fabricación de Nébularis.",
+      "primary_objective": "Fabricar y ensamblar el Cowsmo-1.",
+      "secondary_objectives": "- Procesar materiales.\n- Fabricar componentes.\n- Construir los módulos.\n- Instalar los sistemas de navegación.\n- Preparar el combustible.\n- Realizar pruebas de funcionamiento.",
+      "mechanics": "- Fabricación modular.\n- Administración de recursos.\n- Procesamiento de materiales.\n- Uso de la Eco-Refinadora.\n- Ensamblaje de componentes.",
+      "rewards": "Cowsmo-1 listo para el viaje.",
+      "number": "06"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-029",
+    "slug": "wc-029-la-estacion-central-el-rescate",
+    "title": "Nivel 07 — La Estación Central: El rescate",
+    "category": "Niveles",
+    "content": "Número:\n07.\n\nActo:\n11.\n\nTipo:\nInfiltración y rescate.\n\nUbicación:\nEstación Central.\n\nDescripción:\nMoo-ry llega a una enorme estación espacial donde encuentra a sus amigos y otros habitantes de Nébularis prisioneros. Deberá infiltrarse, superar los sistemas de vigilancia y desactivar el núcleo energético para liberarlos.\n\nObjetivo principal:\nRescatar a los prisioneros y desactivar el núcleo energético.\n\nObjetivos secundarios:\n- Evitar las cámaras de vigilancia.\n- Superar los sistemas de seguridad.\n- Desactivar generadores.\n- Resolver puzles energéticos.\n- Liberar las jaulas.\n- Reunir a los amigos.\n\nMecánicas:\n- Infiltración.\n- Resolución de puzles.\n- Manipulación de energía.\n- Uso de herramientas.\n- Interacción con prisioneros.\n\nPeligros:\nTorretas de gas, residuos de plasma, vigilancia y sistemas automatizados.\n\nRecompensa:\nRescate de Lumo, Tiko, Bumi y los habitantes de Nébularis.\n\nDesenlace:\nLa desactivación del núcleo provoca el colapso de la estación y da inicio a la secuencia de escape.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-029",
+      "description": "Moo-ry llega a una enorme estación espacial donde encuentra a sus amigos y otros habitantes de Nébularis prisioneros. Deberá infiltrarse, superar los sistemas de vigilancia y desactivar el núcleo energético para liberarlos.",
+      "type": "Infiltración y rescate.",
+      "location": "Estación Central.",
+      "primary_objective": "Rescatar a los prisioneros y desactivar el núcleo energético.",
+      "secondary_objectives": "- Evitar las cámaras de vigilancia.\n- Superar los sistemas de seguridad.\n- Desactivar generadores.\n- Resolver puzles energéticos.\n- Liberar las jaulas.\n- Reunir a los amigos.",
+      "mechanics": "- Infiltración.\n- Resolución de puzles.\n- Manipulación de energía.\n- Uso de herramientas.\n- Interacción con prisioneros.",
+      "rewards": "Rescate de Lumo, Tiko, Bumi y los habitantes de Nébularis.",
+      "number": "07"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-030",
+    "slug": "wc-030-mapa-de-verdalia",
+    "title": "Mapa de Verdalia",
+    "category": "Mapas",
+    "content": "Nombre:\nMapa de Verdalia.\n\nTipo:\nMapa mundial.\n\nDescripción:\nRepresentación del planeta natal de Moo-ry, sus regiones naturales y los espacios donde sus habitantes desarrollan actividades sostenibles.\n\nUbicaciones principales:\n- Zonas boscosas.\n- Áreas de cultivo.\n- Invernaderos.\n- Fuentes de agua.\n- Centros de aprovechamiento de recursos.\n- Asentamientos de sus habitantes.\n\nPersonajes relacionados:\nMoo-ry, Lumo, Tiko y Bumi.\n\nHistoria relacionada:\nActo 1.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-030",
+      "description": "Representación del planeta natal de Moo-ry, sus regiones naturales y los espacios donde sus habitantes desarrollan actividades sostenibles.",
+      "type": "Mapa mundial.",
+      "characters": "Moo-ry, Lumo, Tiko y Bumi.",
+      "zones": "- Zonas boscosas.\n- Áreas de cultivo.\n- Invernaderos.\n- Fuentes de agua.\n- Centros de aprovechamiento de recursos.\n- Asentamientos de sus habitantes.",
+      "editorial_note": "Distribución y detalles del mapa propuestos; pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-031",
+    "slug": "wc-031-mapa-general-de-nebularis",
+    "title": "Mapa general de Nébularis",
+    "category": "Mapas",
+    "content": "Nombre:\nMapa de Nébularis.\n\nTipo:\nMapa mundial.\n\nDescripción:\nRepresentación general de las regiones industriales y naturales de Nébularis, mostrando el territorio deteriorado por la explotación de Malkor y Veyra.\n\nUbicaciones principales:\n- Región de aterrizaje.\n- Laboratorio abandonado.\n- Vertedero tecnológico.\n- Lago contaminado.\n- Presa hidroeléctrica.\n- Base Central.\n- Taller de fabricación.\n- Estación Central.\n\nPersonajes relacionados:\nMoo-ry, Nebulinos, Nebulos y Recon-X.\n\nHistoria relacionada:\nActos 2 al 14.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-031",
+      "description": "Representación general de las regiones industriales y naturales de Nébularis, mostrando el territorio deteriorado por la explotación de Malkor y Veyra.",
+      "type": "Mapa mundial.",
+      "characters": "Moo-ry, Nebulinos, Nebulos y Recon-X.",
+      "zones": "- Región de aterrizaje.\n- Laboratorio abandonado.\n- Vertedero tecnológico.\n- Lago contaminado.\n- Presa hidroeléctrica.\n- Base Central.\n- Taller de fabricación.\n- Estación Central.",
+      "editorial_note": "Distribución y detalles del mapa propuestos; pendientes de validación."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-032",
+    "slug": "wc-032-region-de-aterrizaje",
+    "title": "Región de aterrizaje",
+    "category": "Mapas",
+    "content": "Nombre:\nRegión de aterrizaje.\n\nNivel relacionado:\n01.\n\nDescripción:\nZona desolada donde Moo-ry despierta después de caer de la nave de transporte.\n\nPuntos de interés:\nCápsula de aterrizaje, terreno agrietado, campo de chatarra y refugio.\n\nElementos destacados:\nGrietas, calor extremo y tormentas ácidas.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-032",
+      "description": "Zona desolada donde Moo-ry despierta después de caer de la nave de transporte.",
+      "related_level": "01.",
+      "points_of_interest": "Cápsula de aterrizaje, terreno agrietado, campo de chatarra y refugio.",
+      "editorial_note": "Distribución y detalles del mapa propuestos; pendientes de validación.",
+      "related_levels": "01."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-033",
+    "slug": "wc-033-region-del-laboratorio",
+    "title": "Región del laboratorio",
+    "category": "Mapas",
+    "content": "Nombre:\nRegión del laboratorio abandonado.\n\nNivel relacionado:\n02.\n\nDescripción:\nInstalación científica donde Moo-ry recupera planos, registros y conocimientos tecnológicos.\n\nPuntos de interés:\nSala de investigación, cámara de circuitos, laboratorio de materiales y archivo central.\n\nElementos destacados:\nTerminales, mecanismos y circuitos.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-033",
+      "description": "Instalación científica donde Moo-ry recupera planos, registros y conocimientos tecnológicos.",
+      "related_level": "02.",
+      "points_of_interest": "Sala de investigación, cámara de circuitos, laboratorio de materiales y archivo central.",
+      "editorial_note": "Distribución y detalles del mapa propuestos; pendientes de validación.",
+      "related_levels": "02."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-034",
+    "slug": "wc-034-region-del-vertedero",
+    "title": "Región del vertedero",
+    "category": "Mapas",
+    "content": "Nombre:\nRegión del vertedero tecnológico.\n\nNivel relacionado:\n03.\n\nDescripción:\nGran extensión de residuos industriales y electrónicos donde Moo-ry recupera materiales reutilizables.\n\nPuntos de interés:\nMontañas de chatarra, zona electrónica, área de clasificación y almacén.\n\nElementos destacados:\nContenedores, cintas transportadoras y componentes.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-034",
+      "description": "Gran extensión de residuos industriales y electrónicos donde Moo-ry recupera materiales reutilizables.",
+      "related_level": "03.",
+      "points_of_interest": "Montañas de chatarra, zona electrónica, área de clasificación y almacén.",
+      "editorial_note": "Distribución y detalles del mapa propuestos; pendientes de validación.",
+      "related_levels": "03."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-035",
+    "slug": "wc-035-region-del-lago-y-la-presa",
+    "title": "Región del lago y la presa",
+    "category": "Mapas",
+    "content": "Nombre:\nRegión del lago contaminado.\n\nNivel relacionado:\n04.\n\nDescripción:\nTerritorio que contiene un lago afectado por residuos industriales y una presa hidroeléctrica fuera de funcionamiento.\n\nPuntos de interés:\nOrilla contaminada, tuberías, zona de filtros, compuertas y central hidroeléctrica.\n\nElementos destacados:\nAgua contaminada, turbinas y filtros.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-035",
+      "description": "Territorio que contiene un lago afectado por residuos industriales y una presa hidroeléctrica fuera de funcionamiento.",
+      "related_level": "04.",
+      "points_of_interest": "Orilla contaminada, tuberías, zona de filtros, compuertas y central hidroeléctrica.",
+      "editorial_note": "Distribución y detalles del mapa propuestos; pendientes de validación.",
+      "related_levels": "04."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-036",
+    "slug": "wc-036-region-de-la-base-central",
+    "title": "Región de la Base Central",
+    "category": "Mapas",
+    "content": "Nombre:\nRegión de la Base Central.\n\nNivel relacionado:\n05.\n\nDescripción:\nComplejo industrial donde se procesan y compactan los residuos tecnológicos.\n\nPuntos de interés:\nEntrada de carga, trituradoras, prensas, cámara de seguridad y zona de Recon-X.\n\nElementos destacados:\nMaquinaria industrial y sistemas automatizados.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-036",
+      "description": "Complejo industrial donde se procesan y compactan los residuos tecnológicos.",
+      "related_level": "05.",
+      "points_of_interest": "Entrada de carga, trituradoras, prensas, cámara de seguridad y zona de Recon-X.",
+      "editorial_note": "Distribución y detalles del mapa propuestos; pendientes de validación.",
+      "related_levels": "05."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-037",
+    "slug": "wc-037-region-del-taller-de-fabricacion",
+    "title": "Región del taller de fabricación",
+    "category": "Mapas",
+    "content": "Nombre:\nRegión del taller de fabricación.\n\nNivel relacionado:\n06.\n\nDescripción:\nInstalación donde Moo-ry utiliza los recursos recuperados para construir el Cowsmo-1.\n\nPuntos de interés:\nÁrea de procesamiento, cámara de fabricación, Eco-Refinadora, plataforma de ensamblaje y zona de pruebas.\n\nElementos destacados:\nComponentes, motores y sistemas de navegación.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-037",
+      "description": "Instalación donde Moo-ry utiliza los recursos recuperados para construir el Cowsmo-1.",
+      "related_level": "06.",
+      "points_of_interest": "Área de procesamiento, cámara de fabricación, Eco-Refinadora, plataforma de ensamblaje y zona de pruebas.",
+      "editorial_note": "Distribución y detalles del mapa propuestos; pendientes de validación.",
+      "related_levels": "06."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-038",
+    "slug": "wc-038-region-de-la-estacion-central",
+    "title": "Región de la Estación Central",
+    "category": "Mapas",
+    "content": "Nombre:\nRegión de la Estación Central.\n\nNivel relacionado:\n07.\n\nDescripción:\nInstalación espacial donde se encuentran retenidos Moo-ry y sus amigos, junto con otros habitantes de Nébularis.\n\nPuntos de interés:\nBahía de acceso, sector de vigilancia, área de procesamiento, jaulas energéticas, generadores, núcleo energético y plataforma de escape.\n\nElementos destacados:\nSistemas de seguridad, energía y mecanismos de liberación.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-038",
+      "description": "Instalación espacial donde se encuentran retenidos Moo-ry y sus amigos, junto con otros habitantes de Nébularis.",
+      "related_level": "07.",
+      "points_of_interest": "Bahía de acceso, sector de vigilancia, área de procesamiento, jaulas energéticas, generadores, núcleo energético y plataforma de escape.",
+      "editorial_note": "Distribución y detalles del mapa propuestos; pendientes de validación.",
+      "related_levels": "07."
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-039",
+    "slug": "wc-039-el-planeta-verde-verdalia",
+    "title": "Acto 01 — El planeta verde: Verdalia",
+    "category": "Historia",
+    "content": "Número:\nActo 01.\n\nTipo:\nIntroducción narrativa.\n\nMundo:\nVerdalia.\n\nPersonajes:\nMoo-ry, Lumo, Tiko y Bumi.\n\nResumen:\nSe presenta Verdalia, un planeta donde sus habitantes viven en armonía con la naturaleza mediante el reciclaje, la reutilización y las energías limpias. Conocemos a Moo-ry y sus tres amigos.\n\nRelato:\nEn una galaxia muy lejana existía un planeta llamado Verdalia, un lugar lleno de vegetación, agua limpia y tecnología sostenible. Allí vivía Moo-ry junto a sus amigos Lumo, Tiko y Bumi. Los cuatro disfrutaban explorando su hogar y aprendiendo nuevas formas de aprovechar los recursos sin dañar el medio ambiente.\n\nResultado:\nPresentación del universo y los protagonistas.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-039",
+      "description": "Se presenta Verdalia, un planeta donde sus habitantes viven en armonía con la naturaleza mediante el reciclaje, la reutilización y las energías limpias. Conocemos a Moo-ry y sus tres amigos.",
+      "type": "Introducción narrativa.",
+      "location": "Verdalia.",
+      "characters": "Moo-ry, Lumo, Tiko y Bumi.",
+      "full_story": "En una galaxia muy lejana existía un planeta llamado Verdalia, un lugar lleno de vegetación, agua limpia y tecnología sostenible. Allí vivía Moo-ry junto a sus amigos Lumo, Tiko y Bumi. Los cuatro disfrutaban explorando su hogar y aprendiendo nuevas formas de aprovechar los recursos sin dañar el medio ambiente.",
+      "key_events": "Presentación del universo y los protagonistas.",
+      "act_number": "Acto 01"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-040",
+    "slug": "wc-040-los-gobernantes-de-nebularis",
+    "title": "Acto 02 — Los gobernantes de Nébularis",
+    "category": "Historia",
+    "content": "Número:\nActo 02.\n\nTipo:\nContexto narrativo.\n\nMundo:\nNébularis.\n\nPersonajes:\nRey Malkor y Reina Veyra.\n\nResumen:\nSe presenta la conquista de Nébularis y la explotación de sus habitantes y recursos.\n\nRelato:\nEl Rey Malkor y la Reina Veyra conquistaron Nébularis y obligaron a sus habitantes a trabajar en minas, laboratorios y fábricas. La explotación descontrolada provocó contaminación, temperaturas extremas, lluvias ácidas y pérdida de vegetación. El planeta comenzó a deteriorarse.\n\nResultado:\nSe establece el conflicto ambiental y social.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-040",
+      "description": "Se presenta la conquista de Nébularis y la explotación de sus habitantes y recursos.",
+      "type": "Contexto narrativo.",
+      "location": "Nébularis.",
+      "characters": "Rey Malkor y Reina Veyra.",
+      "full_story": "El Rey Malkor y la Reina Veyra conquistaron Nébularis y obligaron a sus habitantes a trabajar en minas, laboratorios y fábricas. La explotación descontrolada provocó contaminación, temperaturas extremas, lluvias ácidas y pérdida de vegetación. El planeta comenzó a deteriorarse.",
+      "key_events": "Se establece el conflicto ambiental y social.",
+      "act_number": "Acto 02"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-041",
+    "slug": "wc-041-los-habitantes-desaparecidos",
+    "title": "Acto 03 — Los habitantes desaparecidos",
+    "category": "Historia",
+    "content": "Número:\nActo 03.\n\nTipo:\nContexto narrativo.\n\nMundo:\nVerdalia.\n\nPersonajes:\nMalkor, Veyra y habitantes de Verdalia.\n\nResumen:\nLos gobernantes descubren los conocimientos ambientales de Verdalia y comienzan a capturar a sus habitantes.\n\nRelato:\nMalkor y Veyra descubrieron que los habitantes de Verdalia podían reciclar materiales y recuperar tecnología. Decidieron capturarlos para aprovechar sus conocimientos y utilizarlos en las instalaciones industriales de Nébularis. Moo-ry y sus amigos también fueron secuestrados.\n\nResultado:\nLos protagonistas son llevados fuera de su planeta.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-041",
+      "description": "Los gobernantes descubren los conocimientos ambientales de Verdalia y comienzan a capturar a sus habitantes.",
+      "type": "Contexto narrativo.",
+      "location": "Verdalia.",
+      "characters": "Malkor, Veyra y habitantes de Verdalia.",
+      "full_story": "Malkor y Veyra descubrieron que los habitantes de Verdalia podían reciclar materiales y recuperar tecnología. Decidieron capturarlos para aprovechar sus conocimientos y utilizarlos en las instalaciones industriales de Nébularis. Moo-ry y sus amigos también fueron secuestrados.",
+      "key_events": "Los protagonistas son llevados fuera de su planeta.",
+      "act_number": "Acto 03"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-042",
+    "slug": "wc-042-un-viaje-inesperado",
+    "title": "Acto 04 — Un viaje inesperado",
+    "category": "Historia",
+    "content": "Número:\nActo 04.\n\nTipo:\nIntroducción a la aventura.\n\nMundo:\nEspacio exterior.\n\nPersonajes:\nMoo-ry, Lumo, Tiko y Bumi.\n\nResumen:\nDurante el transporte hacia Nébularis, los protagonistas son expulsados accidentalmente de la nave de carga.\n\nRelato:\nMoo-ry y sus amigos despertaron dentro de una nave de transporte equipada con trajes espaciales y herramientas. Durante una turbulencia, uno de los controles fue activado accidentalmente y los compartimentos de carga comenzaron a expulsar a los prisioneros. Los cuatro amigos cayeron en diferentes regiones de Nébularis.\n\nResultado:\nMoo-ry despierta sola en un planeta desconocido.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-042",
+      "description": "Durante el transporte hacia Nébularis, los protagonistas son expulsados accidentalmente de la nave de carga.",
+      "type": "Introducción a la aventura.",
+      "location": "Espacio exterior.",
+      "characters": "Moo-ry, Lumo, Tiko y Bumi.",
+      "full_story": "Moo-ry y sus amigos despertaron dentro de una nave de transporte equipada con trajes espaciales y herramientas. Durante una turbulencia, uno de los controles fue activado accidentalmente y los compartimentos de carga comenzaron a expulsar a los prisioneros. Los cuatro amigos cayeron en diferentes regiones de Nébularis.",
+      "key_events": "Moo-ry despierta sola en un planeta desconocido.",
+      "act_number": "Acto 04"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-043",
+    "slug": "wc-043-nebularis-un-planeta-al-borde-del-colapso",
+    "title": "Acto 05 — Nébularis: Un planeta al borde del colapso",
+    "category": "Historia",
+    "content": "Número:\nActo 05.\n\nTipo:\nNivel jugable.\n\nMundo:\nNébularis.\n\nPersonaje principal:\nMoo-ry.\n\nResumen:\nMoo-ry despierta en un entorno hostil y debe encontrar un refugio para protegerse de las condiciones ambientales.\n\nRelato:\nAl despertar, Moo-ry encontró un planeta completamente diferente a Verdalia. El cielo estaba cubierto de nubes contaminadas, el suelo agrietado y el calor era sofocante. Con su Pistola de Imán comenzó a despejar obstáculos y recuperar piezas hasta encontrar un refugio seguro.\n\nResultado:\nMoo-ry encuentra una zona segura y comienza a explorar.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-043",
+      "description": "Moo-ry despierta en un entorno hostil y debe encontrar un refugio para protegerse de las condiciones ambientales.",
+      "type": "Nivel jugable.",
+      "location": "Nébularis.",
+      "characters": "Moo-ry.",
+      "full_story": "Al despertar, Moo-ry encontró un planeta completamente diferente a Verdalia. El cielo estaba cubierto de nubes contaminadas, el suelo agrietado y el calor era sofocante. Con su Pistola de Imán comenzó a despejar obstáculos y recuperar piezas hasta encontrar un refugio seguro.",
+      "key_events": "Moo-ry encuentra una zona segura y comienza a explorar.",
+      "act_number": "Acto 05"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-044",
+    "slug": "wc-044-el-laboratorio-abandonado",
+    "title": "Acto 06 — El laboratorio abandonado",
+    "category": "Historia",
+    "content": "Número:\nActo 06.\n\nTipo:\nNivel jugable.\n\nMundo:\nNébularis.\n\nPersonaje principal:\nMoo-ry.\n\nResumen:\nMoo-ry encuentra un laboratorio abandonado y recupera información científica y planos tecnológicos.\n\nRelato:\nAl explorar el planeta, Moo-ry encontró una antigua instalación científica. Reparó terminales y circuitos para acceder a los registros almacenados. Allí descubrió información sobre la explotación industrial y recuperó planos y recetas que le ayudarían a fabricar nuevos componentes.\n\nResultado:\nObtiene conocimientos y planos de fabricación.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-044",
+      "description": "Moo-ry encuentra un laboratorio abandonado y recupera información científica y planos tecnológicos.",
+      "type": "Nivel jugable.",
+      "location": "Nébularis.",
+      "characters": "Moo-ry.",
+      "full_story": "Al explorar el planeta, Moo-ry encontró una antigua instalación científica. Reparó terminales y circuitos para acceder a los registros almacenados. Allí descubrió información sobre la explotación industrial y recuperó planos y recetas que le ayudarían a fabricar nuevos componentes.",
+      "key_events": "Obtiene conocimientos y planos de fabricación.",
+      "act_number": "Acto 06"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-045",
+    "slug": "wc-045-el-vertedero-tecnologico",
+    "title": "Acto 07 — El vertedero tecnológico",
+    "category": "Historia",
+    "content": "Número:\nActo 07.\n\nTipo:\nNivel jugable.\n\nMundo:\nNébularis.\n\nPersonaje principal:\nMoo-ry.\n\nResumen:\nMoo-ry llega a un vertedero tecnológico y comienza a recuperar y clasificar residuos.\n\nRelato:\nEnormes montañas de aparatos electrónicos, cables y piezas industriales cubrían el paisaje. Moo-ry decidió separar los materiales que todavía podían aprovecharse de aquellos que se encontraban demasiado dañados. Así consiguió recuperar componentes que podrían utilizarse para reparar máquinas y construir nuevas estructuras.\n\nResultado:\nObtiene materiales reutilizables.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-045",
+      "description": "Moo-ry llega a un vertedero tecnológico y comienza a recuperar y clasificar residuos.",
+      "type": "Nivel jugable.",
+      "location": "Nébularis.",
+      "characters": "Moo-ry.",
+      "full_story": "Enormes montañas de aparatos electrónicos, cables y piezas industriales cubrían el paisaje. Moo-ry decidió separar los materiales que todavía podían aprovecharse de aquellos que se encontraban demasiado dañados. Así consiguió recuperar componentes que podrían utilizarse para reparar máquinas y construir nuevas estructuras.",
+      "key_events": "Obtiene materiales reutilizables.",
+      "act_number": "Acto 07"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-046",
+    "slug": "wc-046-el-lago-contaminado-y-la-presa-olvidada",
+    "title": "Acto 08 — El lago contaminado y la presa olvidada",
+    "category": "Historia",
+    "content": "Número:\nActo 08.\n\nTipo:\nNivel jugable.\n\nMundo:\nNébularis.\n\nPersonaje principal:\nMoo-ry.\n\nResumen:\nMoo-ry recupera un lago contaminado y reactiva una presa hidroeléctrica.\n\nRelato:\nMoo-ry encontró un lago cubierto de aceite, químicos y basura. Cerca de allí descubrió una antigua presa fuera de funcionamiento. Después de recuperar una Pistola de Succión y reparar los filtros, tuberías y turbinas, consiguió limpiar parte del agua y reactivar la instalación hidroeléctrica.\n\nResultado:\nDesbloquea la Pistola de Succión y recupera una fuente de energía limpia.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-046",
+      "description": "Moo-ry recupera un lago contaminado y reactiva una presa hidroeléctrica.",
+      "type": "Nivel jugable.",
+      "location": "Nébularis.",
+      "characters": "Moo-ry.",
+      "full_story": "Moo-ry encontró un lago cubierto de aceite, químicos y basura. Cerca de allí descubrió una antigua presa fuera de funcionamiento. Después de recuperar una Pistola de Succión y reparar los filtros, tuberías y turbinas, consiguió limpiar parte del agua y reactivar la instalación hidroeléctrica.",
+      "key_events": "Desbloquea la Pistola de Succión y recupera una fuente de energía limpia.",
+      "act_number": "Acto 08"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-047",
+    "slug": "wc-047-la-base-central-y-recon-x",
+    "title": "Acto 09 — La Base Central y Recon-X",
+    "category": "Historia",
+    "content": "Número:\nActo 09.\n\nTipo:\nNivel jugable.\n\nMundo:\nNébularis.\n\nPersonajes:\nMoo-ry y Recon-X.\n\nResumen:\nMoo-ry llega a una instalación industrial protegida por un guardián mecánico.\n\nRelato:\nEn la Base Central, Moo-ry encontró enormes máquinas que procesaban y compactaban residuos. Sin embargo, Recon-X protegía el acceso a las instalaciones. Después de superar sus ataques, Moo-ry consiguió derrotarlo y acceder a la maquinaria necesaria para fabricar nuevos componentes.\n\nResultado:\nObtiene acceso a los sistemas de procesamiento y fabricación.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-047",
+      "description": "Moo-ry llega a una instalación industrial protegida por un guardián mecánico.",
+      "type": "Nivel jugable.",
+      "location": "Nébularis.",
+      "characters": "Moo-ry y Recon-X.",
+      "full_story": "En la Base Central, Moo-ry encontró enormes máquinas que procesaban y compactaban residuos. Sin embargo, Recon-X protegía el acceso a las instalaciones. Después de superar sus ataques, Moo-ry consiguió derrotarlo y acceder a la maquinaria necesaria para fabricar nuevos componentes.",
+      "key_events": "Obtiene acceso a los sistemas de procesamiento y fabricación.",
+      "act_number": "Acto 09"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-048",
+    "slug": "wc-048-construyendo-el-cowsmo-1",
+    "title": "Acto 10 — Construyendo el Cowsmo-1",
+    "category": "Historia",
+    "content": "Número:\nActo 10.\n\nTipo:\nNivel jugable.\n\nMundo:\nNébularis.\n\nPersonaje principal:\nMoo-ry.\n\nResumen:\nMoo-ry utiliza materiales recuperados y planos científicos para construir una nave espacial.\n\nRelato:\nCon los materiales recuperados y la maquinaria de la Base Central, Moo-ry comenzó a construir el Cowsmo-1. Fabricó sus componentes, ensambló la estructura e instaló los sistemas de navegación y propulsión. También construyó una Eco-Refinadora para obtener combustible mediante el procesamiento controlado de residuos compatibles.\n\nResultado:\nEl Cowsmo-1 queda preparado para viajar a la Estación Central.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-048",
+      "description": "Moo-ry utiliza materiales recuperados y planos científicos para construir una nave espacial.",
+      "type": "Nivel jugable.",
+      "location": "Nébularis.",
+      "characters": "Moo-ry.",
+      "full_story": "Con los materiales recuperados y la maquinaria de la Base Central, Moo-ry comenzó a construir el Cowsmo-1. Fabricó sus componentes, ensambló la estructura e instaló los sistemas de navegación y propulsión. También construyó una Eco-Refinadora para obtener combustible mediante el procesamiento controlado de residuos compatibles.",
+      "key_events": "El Cowsmo-1 queda preparado para viajar a la Estación Central.",
+      "act_number": "Acto 10"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-049",
+    "slug": "wc-049-la-estacion-central-el-rescate",
+    "title": "Acto 11 — La Estación Central: El rescate",
+    "category": "Historia",
+    "content": "Número:\nActo 11.\n\nTipo:\nNivel jugable.\n\nMundo:\nEstación Central.\n\nPersonajes:\nMoo-ry, Lumo, Tiko y Bumi; habitantes de Nébularis.\n\nResumen:\nMoo-ry se infiltra en la estación espacial, encuentra a sus amigos y libera a los habitantes.\n\nRelato:\nMoo-ry llegó a la Estación Central y descubrió que sus amigos estaban encerrados en jaulas energéticas. También encontró a otros Nebulinos y Nebulos obligados a trabajar. Después de superar los sistemas de seguridad, consiguió liberarlos y desactivar el núcleo energético.\n\nResultado:\nLos prisioneros son liberados y comienza el colapso de la estación.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-049",
+      "description": "Moo-ry se infiltra en la estación espacial, encuentra a sus amigos y libera a los habitantes.",
+      "type": "Nivel jugable.",
+      "location": "Estación Central.",
+      "characters": "Moo-ry, Lumo, Tiko y Bumi; habitantes de Nébularis.",
+      "full_story": "Moo-ry llegó a la Estación Central y descubrió que sus amigos estaban encerrados en jaulas energéticas. También encontró a otros Nebulinos y Nebulos obligados a trabajar. Después de superar los sistemas de seguridad, consiguió liberarlos y desactivar el núcleo energético.",
+      "key_events": "Los prisioneros son liberados y comienza el colapso de la estación.",
+      "act_number": "Acto 11"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-050",
+    "slug": "wc-050-el-colapso-del-carguero",
+    "title": "Acto 12 — El colapso del carguero",
+    "category": "Historia",
+    "content": "Número:\nActo 12.\n\nTipo:\nDesenlace narrativo.\n\nMundo:\nEstación Central y espacio exterior.\n\nPersonajes:\nMoo-ry, Lumo, Tiko, Bumi y habitantes rescatados.\n\nResumen:\nLa desactivación del núcleo provoca una falla general en la estación y obliga a todos a escapar.\n\nRelato:\nDespués de desactivar el núcleo energético, las instalaciones comenzaron a fallar. Moo-ry reunió a sus amigos y a los habitantes liberados para llegar al Cowsmo-1. Todos consiguieron abordar la nave y escapar antes de que la estación colapsara.\n\nResultado:\nLos protagonistas logran escapar de Nébularis.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-050",
+      "description": "La desactivación del núcleo provoca una falla general en la estación y obliga a todos a escapar.",
+      "type": "Desenlace narrativo.",
+      "location": "Estación Central y espacio exterior.",
+      "characters": "Moo-ry, Lumo, Tiko, Bumi y habitantes rescatados.",
+      "full_story": "Después de desactivar el núcleo energético, las instalaciones comenzaron a fallar. Moo-ry reunió a sus amigos y a los habitantes liberados para llegar al Cowsmo-1. Todos consiguieron abordar la nave y escapar antes de que la estación colapsara.",
+      "key_events": "Los protagonistas logran escapar de Nébularis.",
+      "act_number": "Acto 12"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-051",
+    "slug": "wc-051-un-nuevo-comienzo",
+    "title": "Acto 13 — Un nuevo comienzo",
+    "category": "Historia",
+    "content": "Número:\nActo 13.\n\nTipo:\nDesenlace narrativo.\n\nMundo:\nVerdalia.\n\nPersonajes:\nMoo-ry, Lumo, Tiko y Bumi.\n\nResumen:\nLos protagonistas regresan a Verdalia y comparten lo sucedido durante su aventura.\n\nRelato:\nDespués de un largo viaje, el Cowsmo-1 aterrizó en Verdalia. Moo-ry y sus amigos fueron recibidos por sus familiares y habitantes. Al contar lo ocurrido en Nébularis, comprendieron que todavía quedaba mucho por hacer. Moo-ry propuso regresar para ayudar a sus habitantes a recuperar su planeta.\n\nResultado:\nLos cuatro amigos deciden regresar a Nébularis.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-051",
+      "description": "Los protagonistas regresan a Verdalia y comparten lo sucedido durante su aventura.",
+      "type": "Desenlace narrativo.",
+      "location": "Verdalia.",
+      "characters": "Moo-ry, Lumo, Tiko y Bumi.",
+      "full_story": "Después de un largo viaje, el Cowsmo-1 aterrizó en Verdalia. Moo-ry y sus amigos fueron recibidos por sus familiares y habitantes. Al contar lo ocurrido en Nébularis, comprendieron que todavía quedaba mucho por hacer. Moo-ry propuso regresar para ayudar a sus habitantes a recuperar su planeta.",
+      "key_events": "Los cuatro amigos deciden regresar a Nébularis.",
+      "act_number": "Acto 13"
+    }
+  },
+  {
+    "_id": "cowsmo-wiki-wc-052",
+    "slug": "wc-052-restaurando-nebularis",
+    "title": "Acto 14 — Restaurando Nébularis",
+    "category": "Historia",
+    "content": "Número:\nActo 14.\n\nTipo:\nDesenlace narrativo audiovisual.\n\nMundo:\nNébularis.\n\nPersonajes:\nMoo-ry, Lumo, Tiko, Bumi, Nebulinos y Nebulos.\n\nResumen:\nMoo-ry y sus amigos regresan a Nébularis para compartir sus conocimientos y ayudar a restaurar el planeta.\n\nRelato:\nMoo-ry y sus amigos regresaron a Nébularis para enseñar a sus habitantes a clasificar residuos, reutilizar materiales y recuperar los recursos naturales. Juntos limpiaron el agua, recuperaron los suelos, construyeron invernaderos y reactivaron fuentes de energía solar, eólica e hidroeléctrica. Poco a poco, la vegetación volvió a crecer y los habitantes comenzaron a construir una nueva sociedad basada en la colaboración y el respeto por el medio ambiente.\n\nFormato:\nVideo narrativo tipo cómic, con viñetas, diálogos, transiciones, música y efectos.\n\nResultado:\nNébularis comienza una nueva etapa de recuperación ambiental y social.",
+    "status": "published",
+    "details": {
+      "record_code": "WC-052",
+      "description": "Moo-ry y sus amigos regresan a Nébularis para compartir sus conocimientos y ayudar a restaurar el planeta.",
+      "type": "Desenlace narrativo audiovisual.",
+      "location": "Nébularis.",
+      "characters": "Moo-ry, Lumo, Tiko, Bumi, Nebulinos y Nebulos.",
+      "full_story": "Moo-ry y sus amigos regresaron a Nébularis para enseñar a sus habitantes a clasificar residuos, reutilizar materiales y recuperar los recursos naturales. Juntos limpiaron el agua, recuperaron los suelos, construyeron invernaderos y reactivaron fuentes de energía solar, eólica e hidroeléctrica. Poco a poco, la vegetación volvió a crecer y los habitantes comenzaron a construir una nueva sociedad basada en la colaboración y el respeto por el medio ambiente.",
+      "key_events": "Nébularis comienza una nueva etapa de recuperación ambiental y social.",
+      "act_number": "Acto 14"
+    }
+  }
+]

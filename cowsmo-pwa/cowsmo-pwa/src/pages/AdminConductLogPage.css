@@ -1,0 +1,26 @@
+.admin-conduct-page{display:grid;gap:15px}
+.admin-conduct-filters{display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px;padding:15px}
+.admin-conduct-filter,.admin-conduct-search{display:grid;gap:6px;color:#526575;font-size:10px;font-weight:800}
+.admin-conduct-filter select,.admin-conduct-search input{height:38px;min-width:190px;padding:0 10px;border:1px solid #deded5;border-radius:9px;background:#fffefa;color:#354b59;font:inherit}
+.admin-conduct-search>div{display:flex;gap:7px}
+.admin-conduct-search input{min-width:220px}
+.admin-conduct-search .btn,.admin-conduct-filters>.btn{min-height:38px;padding:8px 10px;font-size:9px}
+.admin-conduct-results-heading{display:flex;align-items:center;gap:9px}
+.admin-conduct-results-heading>b{display:grid;place-items:center;min-width:25px;height:22px;padding:0 6px;border-radius:12px;background:#e8eee4;color:#55785b;font-size:10px}
+.admin-conduct-list{display:grid;gap:10px}
+.admin-conduct-entry{display:grid;gap:10px;padding:15px 17px}
+.admin-conduct-entry-heading{display:flex;align-items:center;gap:11px}
+.admin-conduct-change{display:flex;align-items:center;gap:3px;min-width:53px;font:800 15px 'Baloo 2'}
+.admin-conduct-change.increase{color:#4f8058}
+.admin-conduct-change.decrease{color:#b26158}
+.admin-conduct-change.unchanged{color:#8e918a}
+.admin-conduct-user{display:grid;gap:2px;min-width:0;flex:1}
+.admin-conduct-user>b{color:#344f5f;font-size:11px}
+.admin-conduct-user>small{overflow:hidden;color:#8b9691;font-size:9px;text-overflow:ellipsis}
+.admin-conduct-entry-heading>time{color:#85918d;font-size:9px;text-align:right}
+.admin-conduct-entry>p{margin:0;color:#52616d;font-size:11px;line-height:1.55}
+.admin-conduct-entry-footer{display:flex;align-items:center;flex-wrap:wrap;gap:6px 13px;padding-top:8px;border-top:1px solid #eee8dc;color:#75827d;font-size:9px}
+.admin-conduct-entry-footer>span:first-child{color:#526a5c;font-weight:900}
+.admin-conduct-entry-footer>small{overflow:hidden;max-width:100%;color:#9aa19d;text-overflow:ellipsis}
+.admin-conduct-pagination-note{margin:0;color:#85918d;font-size:10px}
+@media(max-width:600px){.admin-conduct-filters{align-items:stretch;flex-direction:column}.admin-conduct-filter select,.admin-conduct-search input{width:100%;min-width:0}.admin-conduct-search>div{align-items:stretch}.admin-conduct-entry-heading{align-items:flex-start;flex-wrap:wrap}.admin-conduct-entry-heading>time{width:100%;margin-left:64px;text-align:left}}

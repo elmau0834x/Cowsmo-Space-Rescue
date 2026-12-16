@@ -1,210 +1,148 @@
+<div align="center">
+
+<img src="Docs/recursos/identidad/Logo%20sin%20fondo.png" alt="Logotipo de Orbital Create" width="90">
+<img src="Docs/recursos/identidad/GameLogo.png" alt="Logotipo de Cowsmo: Space Rescue" width="280">
+
 # Cowsmo: Space Rescue
 
-<p align="center">
-  <strong>Ecosistema digital de entretenimiento y educación ambiental</strong><br>
-  <em>«Reciclar, recuperar y reconstruir»</em>
-</p>
+### Aventura espacial · rescate · restauración ambiental
 
-<p align="center">
-  <img src="./src/img/Documentacion/Portada del juego.jpeg" alt="Cowsmo: Space Rescue" height="380"/>
-</p>
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=20232A)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)
+![MongoDB Atlas](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)
 
-<p align="center">
-  Proyecto multiplataforma integrado por un videojuego 2.5D, una aplicación móvil y una aplicación web progresiva (PWA), orientado al entretenimiento y la educación ambiental.
-</p>
+[Documentación](Docs/README.md) · [Videojuego](cowsmo-unity/README.md) · [PWA](cowsmo-pwa/README.md) · [Flutter](cowsmo-flutter/README.md) · [Backend](cowsmo-backend/README.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge" alt="Estado del proyecto"/>
-  <img src="https://img.shields.io/badge/Unity-2.5D-black?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"/>
-  <img src="https://img.shields.io/badge/Flutter-Mobile-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/React-PWA-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Python-Backend-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/FastAPI-API-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-</p>
+</div>
 
-<p align="center">
-  <img src="./src/img/Logo%20sin%20fondo.png" alt="Orbital Create" height="150"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./src/img/GameLogo.png" alt="Cowsmo: Space Rescue Logo" height="130"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <strong>Orbital Create</strong> &nbsp; | &nbsp; <strong>Proyecto Cowsmo: Space Rescue</strong>
-</p>
+<img src="Docs/recursos/identidad/referencias-visuales/Protagonista%20e%20Identidad%20%28Moo-Ry%20%26%20Logo%29.png" alt="Referencia visual de Moo-Ry y la identidad de Cowsmo" width="460">
 
----
+*Referencia conceptual de identidad y color; no es una captura de una versión ejecutable.*
 
-## Tabla de contenidos
+</div>
 
-1. [Descripción del proyecto](#descripción-del-proyecto)
-2. [Características principales](#características-principales)
-3. [Tecnologías utilizadas](#tecnologías-utilizadas)
-4. [Arquitectura del sistema](#arquitectura-del-sistema)
-5. [Estructura del proyecto](#estructura-del-proyecto)
-6. [Requisitos previos](#requisitos-previos)
-7. [Instalación](#instalación)
-8. [Configuración](#configuración)
-9. [Ejecución](#ejecución)
-10. [Uso del sistema](#uso-del-sistema)
-11. [Documentación](#documentación)
-12. [Pruebas](#pruebas)
-13. [Equipo de desarrollo](#equipo-de-desarrollo)
-14. [Versionamiento](#versionamiento)
-15. [Licencia](#licencia)
-16. [Contacto](#contacto)
+> **Estado:** proyecto en desarrollo. La documentación diferencia el diseño, los avances reportados y la validación pendiente. Una descripción funcional no acredita por sí sola que esté implementada o probada.
 
-## Descripción del proyecto
+<a id="indice"></a>
 
-### ¿Qué es Cowsmo: Space Rescue?
+## Índice
 
-**Cowsmo: Space Rescue** es un proyecto tecnológico y de entretenimiento que integra tres productos digitales: un videojuego en dos dimensiones y media (2.5D), una aplicación móvil y una aplicación web progresiva (PWA).
+- [Proyecto](#proyecto)
+- [Objetivos y características](#objetivos-y-características)
+- [Arquitectura y tecnologías](#arquitectura-y-tecnologías)
+- [Productos y estado de las fuentes](#productos-y-estado-de-las-fuentes)
+- [Estructura del repositorio](#estructura-del-repositorio)
+- [Documentación](#documentación)
+- [Instalación, ejecución y pruebas](#instalación-ejecución-y-pruebas)
+- [Estado y equipo](#estado-y-equipo)
 
-Su propósito es combinar el entretenimiento interactivo con la educación ambiental, mediante experiencias que permitan transmitir conocimientos relacionados con el reciclaje, la sostenibilidad, la contaminación y la conservación del medio ambiente.
+## Proyecto
 
-La propuesta se desarrolla alrededor de **Moo-ry**, una protagonista que emprende una misión para recuperar su planeta y rescatar a sus amigos, enfrentándose a las consecuencias de la explotación irresponsable de los recursos naturales.
+**Cowsmo: Space Rescue** es una propuesta de aventura de plataformas 2.5D protagonizada por Moo-Ry. El diseño combina exploración espacial, rescate de personajes, recolección y reutilización de materiales, y recuperación visible de entornos. El videojuego es el producto central de un ecosistema que contempla además una PWA y una aplicación móvil.
 
-### Problemática
+La identidad visual original del proyecto usa escenarios de apariencia artesanal, cartón y papel. Las imágenes del repositorio son referencias de diseño y recursos de producto; cada imagen se describe en el [catálogo gráfico](Docs/recursos/catalogo-de-recursos.md).
 
-La contaminación, la acumulación de residuos tecnológicos y la degradación de los ecosistemas representan problemáticas ambientales que requieren mayor concientización y participación social.
+Consulta la [descripción y alcance del proyecto](Docs/proyecto.md) y el [Game Design Document](Docs/videojuego/gdd.md) para el detalle narrativo y jugable.
 
-Asimismo, existe la necesidad de incorporar herramientas interactivas que permitan transmitir conocimientos sobre el aprovechamiento responsable de los recursos y la conservación ambiental mediante experiencias accesibles y atractivas.
+## Objetivos y características
 
-### Solución propuesta
+El proyecto busca desarrollar una aventura ambiental multiplataforma, acompañada de productos digitales y servicios compartidos. Entre las características descritas en el diseño se encuentran:
 
-Cowsmo: Space Rescue propone un ecosistema digital que combina videojuegos y aplicaciones complementarias para promover la educación ambiental a través de la interacción tecnológica.
+- Explorar mundos y niveles como Moo-Ry.
+- Recuperar materiales y rescatar personajes.
+- Representar la restauración ambiental mediante cambios en los escenarios.
+- Ofrecer contenido complementario mediante productos web y móviles.
+- Gestionar perfiles, progreso y contenido mediante servicios compartidos, con integración aún pendiente de validación técnica.
 
-Mediante sus diferentes productos, busca ofrecer experiencias de entretenimiento, información y aprendizaje relacionadas con la economía circular y el cuidado del medio ambiente.
+El alcance, los objetivos y las decisiones pendientes se mantienen en la [documentación general](Docs/proyecto.md). Las características de diseño no se presentan como funcionalidades verificadas.
 
-### Productos del ecosistema
+## Arquitectura y tecnologías
 
-El proyecto está conformado por tres productos interconectados:
+La arquitectura documentada conserva estos componentes:
 
-| Producto | Tecnología | Propósito |
+| Área | Tecnología o producto | Estado de la fuente |
 |---|---|---|
-| Videojuego 2.5D | Unity | Ofrecer una experiencia de entretenimiento y exploración con mecánicas relacionadas con la recuperación ambiental. |
-| Aplicación móvil | Flutter | Complementar la experiencia mediante perfiles, estadísticas, contenido educativo y funcionalidades adicionales. |
-| Aplicación web progresiva (PWA) | React | Proporcionar acceso web a información, rankings, contenido educativo y Wiki-Cowsmo. |
+| Videojuego | Unity 6, C# | Proyecto fuente incorporado; compilación y ejecución no verificadas. |
+| PWA | React, TypeScript, Vite | Proyecto fuente incorporado. |
+| Aplicación móvil | Flutter, Dart | Proyecto fuente incorporado en `cowsmo-flutter/cowsmo-flutter/cowsmo-flutter`; análisis y ejecución no verificados. |
+| API | Python y FastAPI | Proyecto fuente incorporado. |
+| Persistencia | MongoDB Atlas y MySQL | Fuentes de configuración disponibles; conexiones requieren validación en el entorno. |
 
-Los tres productos compartirán cuentas de usuario e información mediante una infraestructura centralizada, permitiendo integrar la experiencia del usuario dentro del ecosistema.
+La PWA y Flutter contienen clientes FastAPI; sus integraciones no se han probado de extremo a extremo. Unity contiene una consulta pública de salud y catálogo, corregida a las rutas actuales; el envío de progreso permanece deshabilitado porque el cliente aún no implementa autenticación ni el contrato versionado del Backend.
 
-### Objetivo general
+```mermaid
+flowchart LR
+    PWA["PWA<br/>React + TypeScript"] -->|"comunicación reportada"| API["API<br/>FastAPI"]
+    Flutter["Aplicación Flutter<br/>fuente incorporada"] -->|"cliente de API presente; validar"| API
+    Unity["Videojuego Unity<br/>fuente incorporada"] -->|"health y catálogo; progreso pendiente"| API
+    API --> Mongo["MongoDB Atlas"]
+    API --> MySQL["MySQL"]
+```
 
-Desarrollar un ecosistema de software multiplataforma compuesto por un videojuego 2.5D, una aplicación móvil y una aplicación web progresiva, que integre experiencias de entretenimiento y herramientas educativas para fomentar la conciencia sobre la economía circular, el reciclaje y la conservación ambiental.
+El diagrama resume estados documentados; no acredita conectividad o ejecución. Consulta [arquitectura](Docs/arquitectura/arquitectura.md), [API](Docs/arquitectura/api-y-endpoints.md) y [bases de datos](Docs/arquitectura/base-de-datos.md).
 
-### Público objetivo
+## Productos y estado de las fuentes
 
-Cowsmo: Space Rescue está dirigido al **público general**, sin limitar su propuesta a un grupo específico de edad.
+| Producto | Entrada | Estado |
+|---|---|---|
+| Videojuego Unity 2.5D | [README de Unity](cowsmo-unity/README.md) · [GDD](Docs/videojuego/gdd.md) | Proyecto fuente y escenas incorporados; compilación y pruebas pendientes. |
+| PWA | [README de PWA](cowsmo-pwa/README.md) · [Documentación de producto](Docs/producto/pwa.md) | Código fuente disponible; ejecución e integración no verificadas aquí. |
+| Aplicación móvil Flutter | [README de Flutter](cowsmo-flutter/README.md) | Proyecto Flutter incorporado dentro de dos carpetas anidadas; cliente API y pruebas presentes. |
+| Backend FastAPI | [README de Backend](cowsmo-backend/README.md) | Código y pruebas disponibles; ejecución y conexiones no verificadas aquí. |
 
-Busca ofrecer una experiencia accesible para:
+## Estructura del repositorio
 
-- Personas interesadas en videojuegos de aventura y exploración.
-- Usuarios que buscan contenido relacionado con la educación ambiental.
-- Personas interesadas en el reciclaje y la sostenibilidad.
-- Usuarios que desean participar en actividades y compartir contenido educativo.
+```text
+Cowsmo-Space-Rescue/
+├── README.md
+├── Docs/                  # Documentación central, diagramas e identidad visual
+├── cowsmo-backend/
+│   ├── README.md
+│   └── cowsmo-backend/    # Código FastAPI, datos, scripts y pruebas
+├── cowsmo-pwa/
+│   ├── README.md
+│   └── cowsmo-pwa/        # Código React, configuración y recursos de la PWA
+├── cowsmo-flutter/        # README organizativo
+│   └── cowsmo-flutter/cowsmo-flutter/ # Proyecto Flutter (lib/, test/, pubspec.yaml)
+├── cowsmo-unity/          # Proyecto Unity (Assets/, Packages/, ProjectSettings/)
+└── dbCowsmo.sql           # Dump de referencia con DROP (no usar para instalacion segura)
+```
 
-## Características principales
+Los directorios internos conservan los nombres recibidos. Los artefactos locales como `node_modules/`, `.venv/` y `dist/` no forman parte de esta guía estructural.
 
-Cowsmo: Space Rescue integra funcionalidades de entretenimiento, gestión de información, educación ambiental y participación de usuarios mediante tres productos conectados.
+## Documentación
 
-### Videojuego 2.5D — Unity
+El [índice de documentación](Docs/README.md) organiza el material por área:
 
-- Exploración de escenarios y niveles.
-- Interacción con personajes y elementos del entorno.
-- Mecánicas de recolección de residuos tecnológicos.
-- Restauración de ecosistemas mediante actividades dentro del juego.
-- Sistema de niveles y progresión.
-- Objetos, recursos y coleccionables.
-- Sistema de puntuaciones y rankings.
-- Guardado local y sincronización del progreso en la nube.
+- [Arquitectura y configuración](Docs/arquitectura/README.md)
+- [Calidad y estado de pruebas](Docs/calidad/README.md)
+- [Gestión y planificación](Docs/gestion/README.md)
+- [Modelo de negocio](Docs/negocio/README.md)
+- [Producto, UX y navegación](Docs/producto/README.md)
+- [Diseño del videojuego](Docs/videojuego/README.md)
+- [Recursos gráficos](Docs/recursos/README.md)
+- [Auditoría documental](Docs/auditoria-documental.md)
 
-### Aplicación móvil — Flutter
+## Instalación, ejecución y pruebas
 
-- Registro e inicio de sesión.
-- Administración del perfil de usuario.
-- Consulta de información relacionada con el videojuego.
-- Visualización de estadísticas y progreso.
-- Consulta de rankings.
-- Consejos y actividades educativas ambientales.
-- Información sobre reciclaje y sostenibilidad.
-- Seguimiento de acciones sostenibles.
-- Acceso a contenido educativo.
+Cada producto tiene requisitos y pasos propios. Sigue sus instrucciones para no mezclar configuraciones:
 
-### Aplicación web progresiva — React PWA
+- [Backend: entorno, bases de datos y ejecución local](cowsmo-backend/cowsmo-backend/README.md)
+- [PWA: instalación, configuración, desarrollo y compilación](cowsmo-pwa/cowsmo-pwa/README.md)
+- [Configuración y despliegue del ecosistema](Docs/arquitectura/configuracion-y-despliegue.md)
 
-- Autenticación de usuarios.
-- Consulta y administración de información del perfil.
-- Visualización de estadísticas y rankings.
-- Acceso a contenido educativo.
-- Publicación de contenido por parte de los usuarios, sujeto a revisión administrativa.
-- Acceso a Wiki-Cowsmo.
-- Consulta de contenido previamente disponible sin conexión a Internet mediante mecanismos de almacenamiento en caché.
+En el Backend, PWA, Flutter y Unity hay pruebas, scripts o proyectos disponibles según cada módulo; revisa sus guías antes de ejecutar. La PWA declara `npm run build`, Flutter declara `flutter analyze` y `flutter test`, y Unity contiene el Test Framework. No se afirma que todas estas comprobaciones hayan pasado; consulta el [estado de pruebas](Docs/calidad/estado-de-pruebas.md) para los resultados y bloqueos verificados.
 
-### Servicios compartidos del ecosistema
+## Estado y equipo
 
-- Sistema de cuentas compartidas entre el videojuego, la aplicación móvil y la PWA.
-- Autenticación mediante JWT con Access Token y Refresh Token.
-- Comunicación centralizada mediante una API.
-- Sincronización de información y progreso de los jugadores.
-- Gestión de puntuaciones y rankings globales y por temporadas.
-- Administración y revisión de contenido publicado por los usuarios.
+El proyecto continúa en desarrollo. Se reportan avances parciales en los componentes disponibles; la integración completa, la ejecución reproducible y los resultados de calidad siguen requiriendo validación. Consulta el [estado de pruebas](Docs/calidad/estado-de-pruebas.md) y las [decisiones abiertas del proyecto](Docs/proyecto.md).
 
-Estas características permitirán ofrecer una experiencia integrada, en la que cada producto tendrá funcionalidades propias y compartirá información con los demás componentes del ecosistema.
+La documentación registra nombres y atribuciones históricas del equipo, pero las responsabilidades vigentes requieren confirmación. Consulta [equipo y responsabilidades](Docs/gestion/equipo-y-responsabilidades.md). No se encontró una licencia, guía de contribución o contacto oficial confirmado en los archivos revisados.
 
-## Tecnologías utilizadas
-
-El desarrollo de Cowsmo: Space Rescue utiliza diferentes tecnologías para implementar sus tres productos y los servicios que permiten su integración. La selección tecnológica busca facilitar la comunicación entre componentes, la administración de información y la disponibilidad multiplataforma.
-
-### Videojuego — Unity
-
-| Tecnología | Función |
-|---|---|
-| Unity 6 | Motor de desarrollo del videojuego 2.5D. |
-| C# | Lenguaje de programación para implementar mecánicas, comportamientos y sistemas del videojuego. |
-| Universal Render Pipeline (URP) | Canal de renderizado para la representación gráfica del videojuego. |
-
-### Aplicación móvil — Flutter
-
-| Tecnología | Función |
-|---|---|
-| Flutter | Framework para desarrollar la aplicación móvil multiplataforma. |
-| Dart | Lenguaje de programación utilizado para implementar la aplicación. |
-
-### Aplicación web progresiva — React PWA
-
-| Tecnología | Función |
-|---|---|
-| React | Biblioteca para desarrollar las interfaces de usuario de la aplicación web. |
-| Vite | Herramienta para el desarrollo y construcción de la aplicación web. |
-| PWA | Tecnología que permite ofrecer funcionalidades propias de una aplicación web progresiva, incluyendo disponibilidad parcial sin conexión. |
-
-### Backend y servicios
-
-| Tecnología | Función |
-|---|---|
-| Python | Lenguaje de programación utilizado para desarrollar los servicios del backend. |
-| FastAPI | Framework para construir la API REST y gestionar la comunicación entre los productos del ecosistema. |
-| JWT | Mecanismo de autenticación mediante Access Token y Refresh Token. |
-
-### Bases de datos
-
-| Tecnología | Función |
-|---|---|
-| MongoDB | Base de datos principal de la API para almacenar usuarios, contenido, puntuaciones y rankings. |
-| MySQL | Base de datos complementaria para almacenar información estructurada del videojuego. |
-
-### Infraestructura y despliegue
-
-| Tecnología | Función |
-|---|---|
-| Docker | Herramienta para la contenedorización de los servicios y sus dependencias. |
-| Google Cloud Run | Plataforma de ejecución en la nube para los servicios contenerizados. |
-
-### Gestión y control de versiones
-
-| Tecnología | Función |
-|---|---|
-| Git | Sistema de control de versiones para administrar los cambios del código fuente. |
-| GitHub | Plataforma para alojar repositorios y gestionar la colaboración del equipo. |
-| Jira | Herramienta de apoyo para la organización y seguimiento de actividades del proyecto. |
-| SCRUM | Marco de trabajo ágil utilizado para organizar y gestionar el desarrollo del proyecto. |
+[Volver al índice](#indice)
